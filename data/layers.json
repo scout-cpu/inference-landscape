@@ -1,0 +1,134 @@
+[
+  {
+    "id": "models",
+    "name": "Models",
+    "order": 0.5,
+    "question": "Which new models are companies shipping, and what do they need to run?"
+  },
+  {
+    "id": "agents",
+    "name": "Agents & protocols",
+    "order": 1,
+    "question": "How do agents call tools and talk to each other?"
+  },
+  {
+    "id": "memory",
+    "name": "Agent memory",
+    "order": 1.2,
+    "question": "What does the agent remember from earlier sessions?"
+  },
+  {
+    "id": "input",
+    "name": "Input & tokens",
+    "order": 1.5,
+    "question": "How is the prompt tokenized, trimmed and constrained?"
+  },
+  {
+    "id": "gateway",
+    "name": "Gateways & routers",
+    "order": 2,
+    "question": "Which model or provider gets this request?"
+  },
+  {
+    "id": "guardrails",
+    "name": "Guardrails & security",
+    "order": 2.2,
+    "question": "Is this prompt or answer safe to pass on?"
+  },
+  {
+    "id": "cache",
+    "name": "Response cache",
+    "order": 2.5,
+    "question": "Can a stored answer skip the model entirely?"
+  },
+  {
+    "id": "rag",
+    "name": "Retrieval & vector search",
+    "order": 2.7,
+    "question": "Which documents should the model see for this question?"
+  },
+  {
+    "id": "ingestion",
+    "name": "Document ingestion",
+    "order": 2.8,
+    "question": "How do PDFs, scans and slides become text a model can use?"
+  },
+  {
+    "id": "orchestration",
+    "name": "Inference orchestration",
+    "order": 3,
+    "question": "Which replica serves it, and how is the model split across GPUs?"
+  },
+  {
+    "id": "engines",
+    "name": "Inference engines",
+    "order": 4,
+    "question": "What actually runs the model on the GPU?"
+  },
+  {
+    "id": "kv",
+    "name": "KV cache & data movement",
+    "order": 5,
+    "question": "Where does the attention state live, and how does it move?"
+  },
+  {
+    "id": "runtime",
+    "name": "Local runtimes & optimization",
+    "order": 5.3,
+    "question": "How does a model run on CPUs, laptops and browsers, and how is it shrunk?"
+  },
+  {
+    "id": "managed",
+    "name": "Managed endpoints",
+    "order": 5.6,
+    "question": "Who runs the model for you instead?"
+  },
+  {
+    "id": "scheduling",
+    "name": "Cluster scheduling",
+    "order": 6,
+    "question": "Who gets the GPUs, and are related pods placed together?"
+  },
+  {
+    "id": "finetune",
+    "name": "Fine-tuning & post-training",
+    "order": 6.8,
+    "question": "How is a base model adapted to your data and tasks?"
+  },
+  {
+    "id": "mlops",
+    "name": "MLOps & training",
+    "order": 7,
+    "question": "How are models trained, tracked and shipped?"
+  },
+  {
+    "id": "eval",
+    "name": "Evaluation",
+    "order": 7.5,
+    "question": "Is the model or app good enough to ship?"
+  },
+  {
+    "id": "packaging",
+    "name": "Model packaging & distribution",
+    "order": 7.7,
+    "question": "How are model weights versioned, shipped and pulled onto nodes?"
+  },
+  {
+    "id": "observability",
+    "name": "Observability & benchmarks",
+    "order": 8,
+    "question": "How fast and how costly is it, really?"
+  },
+  {
+    "id": "storage",
+    "name": "Data & storage",
+    "order": 8.7,
+    "question": "Where do datasets, checkpoints and weights live, and how fast do they reach the GPU?"
+  },
+  {
+    "id": "hardware",
+    "name": "Accelerators & drivers",
+    "order": 9,
+    "question": "What silicon and runtime sit under everything?"
+  }
+]
