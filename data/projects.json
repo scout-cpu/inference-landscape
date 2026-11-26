@@ -1,20 +1,5 @@
-[
-  {
-    "id": "agent-sandbox",
-    "added": "2026-09-23",
-    "checked": "researched",
-    "layer": "agents",
-    "license": "Apache-2.0",
-    "name": "Agent Sandbox",
-    "org": "Kubernetes SIG Apps",
-    "slot": "Agent sandbox",
-    "status": "Kubernetes SIG",
-    "summary": "Kubernetes API for isolated, stateful, single-instance workloads such as agent runtimes and RL environments.",
-    "trending": true,
-    "url": "https://github.com/kubernetes-sigs/agent-sandbox"
-  },
-  {
-    "id": "a2a",
+{
+  "a2a": {
     "added": "2026-09-23",
     "checked": "researched",
     "layer": "agents",
@@ -27,8 +12,33 @@
     "trending": false,
     "url": "https://github.com/a2aproject/A2A"
   },
-  {
-    "id": "aibrix",
+  "agent-sandbox": {
+    "added": "2026-09-23",
+    "checked": "researched",
+    "layer": "agents",
+    "license": "Apache-2.0",
+    "name": "Agent Sandbox",
+    "org": "Kubernetes SIG Apps",
+    "slot": "Agent sandbox",
+    "status": "Kubernetes SIG",
+    "summary": "Kubernetes API for isolated, stateful, single-instance workloads such as agent runtimes and RL environments.",
+    "trending": true,
+    "url": "https://github.com/kubernetes-sigs/agent-sandbox"
+  },
+  "agent-substrate": {
+    "added": "2026-11-21",
+    "checked": "researched",
+    "layer": "agents",
+    "license": "Apache-2.0",
+    "name": "Agent Substrate",
+    "org": "Google, CNCF",
+    "slot": "Agent sandbox",
+    "status": "CNCF Sandbox, v1.0",
+    "summary": "Agent execution runtime on Kubernetes using microVMs or gVisor, with fast suspend and resume for dense agent fleets. Google donated it to the CNCF with gVisor.",
+    "trending": true,
+    "url": "https://github.com/agent-substrate/substrate"
+  },
+  "aibrix": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "orchestration",
@@ -41,8 +51,7 @@
     "trending": false,
     "url": "https://github.com/vllm-project/aibrix"
   },
-  {
-    "id": "aiperf",
+  "aiperf": {
     "added": "2026-09-27",
     "checked": "researched",
     "layer": "observability",
@@ -55,8 +64,7 @@
     "trending": true,
     "url": "https://github.com/ai-dynamo/aiperf"
   },
-  {
-    "id": "aistore",
+  "aistore": {
     "added": "2026-09-24",
     "checked": "researched",
     "layer": "storage",
@@ -69,8 +77,7 @@
     "trending": true,
     "url": "https://aistore.nvidia.com/"
   },
-  {
-    "id": "alluxio",
+  "alluxio": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "storage",
@@ -83,8 +90,7 @@
     "trending": false,
     "url": "https://github.com/Alluxio/alluxio"
   },
-  {
-    "id": "aphrodite",
+  "aphrodite": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "engines",
@@ -98,8 +104,7 @@
     "url": "https://github.com/dphnAI/sonar",
     "via": "Inference Atlas"
   },
-  {
-    "id": "argo-workflows",
+  "argo-workflows": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "mlops",
@@ -112,8 +117,7 @@
     "trending": false,
     "url": "https://github.com/argoproj/argo-workflows"
   },
-  {
-    "id": "arize-phoenix",
+  "arize-phoenix": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "observability",
@@ -127,8 +131,7 @@
     "url": "https://github.com/Arize-ai/phoenix",
     "via": "Inference Atlas"
   },
-  {
-    "id": "autogen",
+  "autogen": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "agents",
@@ -141,8 +144,7 @@
     "trending": false,
     "url": "https://github.com/microsoft/autogen"
   },
-  {
-    "id": "awq",
+  "awq": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "runtime",
@@ -156,8 +158,7 @@
     "url": "https://github.com/mit-han-lab/llm-awq",
     "via": "Inference Atlas"
   },
-  {
-    "id": "aws-bedrock",
+  "aws-bedrock": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "managed",
@@ -171,22 +172,7 @@
     "url": "https://aws.amazon.com/bedrock/",
     "via": "Inference Atlas"
   },
-  {
-    "id": "google-ax",
-    "added": "2026-09-23",
-    "checked": "researched",
-    "layer": "agents",
-    "license": "Apache-2.0",
-    "name": "AX",
-    "org": "Google",
-    "slot": "Agent orchestrator",
-    "status": "Open-sourced Sep 2026",
-    "summary": "Kubernetes-style orchestrator that treats agents as stateful actors, with Task, Workspace, Gateway and Model resources and sub-second suspend and resume while agents wait. Workspaces can declare MCP servers.",
-    "trending": true,
-    "url": "https://github.com/google/ax"
-  },
-  {
-    "id": "axolotl",
+  "axolotl": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "finetune",
@@ -199,22 +185,7 @@
     "trending": false,
     "url": "https://github.com/axolotl-ai-cloud/axolotl"
   },
-  {
-    "id": "reflection-beam",
-    "added": "2026-10-08",
-    "checked": "researched",
-    "layer": "models",
-    "license": "Apache-2.0 (weights pending)",
-    "name": "Beam",
-    "org": "Reflection AI",
-    "slot": "Open-weight frontier model",
-    "status": "Announced Oct 5, 2026",
-    "summary": "Text-only sparse MoE with 501B total and about 23B active parameters, aimed at coding and agent work with 1M-token context. Weights under Apache-2.0 are due later in October; early access is by waitlist.",
-    "trending": true,
-    "url": "https://reflection.ai/blog/introducing-beam"
-  },
-  {
-    "id": "bitsandbytes",
+  "bitsandbytes": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "runtime",
@@ -228,8 +199,7 @@
     "url": "https://github.com/bitsandbytes-foundation/bitsandbytes",
     "via": "Inference Atlas"
   },
-  {
-    "id": "bonsai-2-27b",
+  "bonsai-2-27b": {
     "added": "2026-09-23",
     "checked": "researched",
     "layer": "models",
@@ -242,8 +212,7 @@
     "trending": true,
     "url": "https://prismml.com/news/bonsai-2-27b"
   },
-  {
-    "id": "ceph",
+  "ceph": {
     "added": "2026-09-24",
     "checked": "background",
     "layer": "storage",
@@ -256,8 +225,7 @@
     "trending": false,
     "url": "https://github.com/ceph/ceph"
   },
-  {
-    "id": "chroma",
+  "chroma": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "rag",
@@ -270,8 +238,21 @@
     "trending": false,
     "url": "https://github.com/chroma-core/chroma"
   },
-  {
-    "id": "claude-haiku-5-5",
+  "claude-fable-5-2": {
+    "added": "2026-11-23",
+    "checked": "background",
+    "layer": "models",
+    "license": "Proprietary, managed service",
+    "name": "Claude Fable 5.2",
+    "org": "Anthropic",
+    "slot": "Closed frontier model",
+    "status": "Released Nov 9, 2026",
+    "summary": "Update to Fable with better coding, reasoning and vision and up to 30% faster output. Mythos 5.2 shipped alongside it for vetted organizations only.",
+    "trending": true,
+    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "via": "SD Times"
+  },
+  "claude-haiku-5-5": {
     "added": "2026-10-08",
     "checked": "researched",
     "layer": "models",
@@ -284,8 +265,7 @@
     "trending": true,
     "url": "https://www.anthropic.com/claude-haiku-5-5"
   },
-  {
-    "id": "claude-opus-5-5",
+  "claude-opus-5-5": {
     "added": "2026-09-23",
     "checked": "researched",
     "layer": "models",
@@ -298,8 +278,7 @@
     "trending": true,
     "url": "https://www.anthropic.com/claude-opus-5-5"
   },
-  {
-    "id": "claude-sonnet-5-5",
+  "claude-sonnet-5-5": {
     "added": "2026-10-03",
     "checked": "researched",
     "layer": "models",
@@ -312,22 +291,7 @@
     "trending": true,
     "url": "https://www.anthropic.com/claude-sonnet-5-5"
   },
-  {
-    "id": "cloudflare-clef",
-    "added": "2026-10-08",
-    "checked": "researched",
-    "layer": "models",
-    "license": "Apache-2.0",
-    "name": "Clef and Clef-flash",
-    "org": "Cloudflare",
-    "slot": "Decision model",
-    "status": "Released Oct 1, 2026",
-    "summary": "Decision models that return typed choices with probabilities instead of text. Clef is post-trained from Qwen3.8-27B and accepts images; Clef-flash is a smaller Qwen3.5-9B variant for low latency.",
-    "trending": true,
-    "url": "https://blog.cloudflare.com/clef-decision-models/"
-  },
-  {
-    "id": "cloudflare-ai-gateway",
+  "cloudflare-ai-gateway": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "gateway",
@@ -341,8 +305,20 @@
     "url": "https://developers.cloudflare.com/ai-gateway/",
     "via": "Inference Atlas"
   },
-  {
-    "id": "crewai",
+  "cloudflare-clef": {
+    "added": "2026-10-08",
+    "checked": "researched",
+    "layer": "models",
+    "license": "Apache-2.0",
+    "name": "Clef and Clef-flash",
+    "org": "Cloudflare",
+    "slot": "Decision model",
+    "status": "Released Oct 1, 2026",
+    "summary": "Decision models that return typed choices with probabilities instead of text. Clef is post-trained from Qwen3.8-27B and accepts images; Clef-flash is a smaller Qwen3.5-9B variant for low latency.",
+    "trending": true,
+    "url": "https://blog.cloudflare.com/clef-decision-models/"
+  },
+  "crewai": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "agents",
@@ -355,8 +331,7 @@
     "trending": false,
     "url": "https://github.com/crewAIInc/crewAI"
   },
-  {
-    "id": "cuda",
+  "cuda": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "hardware",
@@ -369,8 +344,7 @@
     "trending": false,
     "url": "https://developer.nvidia.com/cuda-toolkit"
   },
-  {
-    "id": "ddn",
+  "ddn": {
     "added": "2026-09-24",
     "checked": "background",
     "layer": "storage",
@@ -383,8 +357,7 @@
     "trending": false,
     "url": "https://www.ddn.com/"
   },
-  {
-    "id": "deepeval",
+  "deepeval": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "eval",
@@ -397,8 +370,7 @@
     "trending": false,
     "url": "https://github.com/confident-ai/deepeval"
   },
-  {
-    "id": "deepseek-v4",
+  "deepseek-v4": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "models",
@@ -411,8 +383,7 @@
     "trending": false,
     "url": "https://www.thundercompute.com/blog/best-open-source-llms"
   },
-  {
-    "id": "deepseek-v4-1-flash",
+  "deepseek-v4-1-flash": {
     "added": "2026-09-23",
     "checked": "researched",
     "layer": "models",
@@ -425,8 +396,7 @@
     "trending": true,
     "url": "https://siliconangle.com/2026/09/10/deepseek-releases-v4-1-flash-says-it-outperforms-flagship-v4-pro/"
   },
-  {
-    "id": "deepspeed-fastgen",
+  "deepspeed-fastgen": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "engines",
@@ -440,8 +410,7 @@
     "url": "https://github.com/deepspeedai/DeepSpeed",
     "via": "Inference Atlas"
   },
-  {
-    "id": "dell-ai-data-platform",
+  "dell-ai-data-platform": {
     "added": "2026-10-08",
     "checked": "researched",
     "layer": "storage",
@@ -455,8 +424,7 @@
     "url": "https://www.blocksandfiles.com/ai-ml/2026/10/06/dell-upgrades-ai-data-platform-to-serve-better-data-faster-to-gpu-ai-compute/5301384",
     "via": "Blocks and Files"
   },
-  {
-    "id": "dify",
+  "dify": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "agents",
@@ -469,8 +437,7 @@
     "trending": false,
     "url": "https://github.com/langgenius/dify"
   },
-  {
-    "id": "digitalocean-managed-agents",
+  "digitalocean-managed-agents": {
     "added": "2026-10-03",
     "checked": "researched",
     "layer": "agents",
@@ -483,8 +450,7 @@
     "trending": true,
     "url": "https://www.digitalocean.com/blog/managed-agents-public-preview"
   },
-  {
-    "id": "docker-cloud-sandboxes",
+  "docker-cloud-sandboxes": {
     "added": "2026-10-03",
     "checked": "researched",
     "layer": "agents",
@@ -497,8 +463,7 @@
     "trending": true,
     "url": "https://www.docker.com/products/docker-sandboxes"
   },
-  {
-    "id": "docling",
+  "docling": {
     "added": "2026-09-23",
     "checked": "researched",
     "layer": "ingestion",
@@ -511,8 +476,7 @@
     "trending": true,
     "url": "https://github.com/docling-project/docling"
   },
-  {
-    "id": "dragonfly",
+  "dragonfly": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "packaging",
@@ -525,22 +489,20 @@
     "trending": false,
     "url": "https://github.com/dragonflyoss/dragonfly"
   },
-  {
-    "id": "kvbm",
+  "dynamo": {
     "added": "2026-09-23",
-    "checked": "background",
-    "layer": "kv",
+    "checked": "researched",
+    "layer": "orchestration",
     "license": "Apache-2.0",
-    "name": "Dynamo KVBM",
+    "name": "NVIDIA Dynamo",
     "org": "NVIDIA",
-    "slot": "KV cache manager",
-    "status": "Part of Dynamo",
-    "summary": "KV Block Manager inside Dynamo that tiers cache across GPU memory, CPU memory and storage.",
-    "trending": false,
+    "slot": "Distributed serving",
+    "status": "v1.6.0 (Oct 22, 2026)",
+    "summary": "Distributed inference framework that splits prefill and decode across GPUs, routes by KV-cache locality and manages GPU memory tiers. Works with vLLM, SGLang and TensorRT-LLM. v1.6.0 adds router flow control hooks and snapshot-backed engine failover.",
+    "trending": true,
     "url": "https://github.com/ai-dynamo/dynamo"
   },
-  {
-    "id": "e2b",
+  "e2b": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "agents",
@@ -553,8 +515,7 @@
     "trending": false,
     "url": "https://github.com/e2b-dev/E2B"
   },
-  {
-    "id": "eagle",
+  "eagle": {
     "added": "2026-09-23",
     "checked": "researched",
     "layer": "engines",
@@ -567,8 +528,7 @@
     "trending": true,
     "url": "https://vllm.ai/blog/2026-05-26-eagle-3-1"
   },
-  {
-    "id": "envoy-ai-gateway",
+  "envoy-ai-gateway": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "gateway",
@@ -581,8 +541,7 @@
     "trending": false,
     "url": "https://github.com/envoyproxy/ai-gateway"
   },
-  {
-    "id": "fluid",
+  "fluid": {
     "added": "2026-09-23",
     "checked": "researched",
     "layer": "storage",
@@ -595,8 +554,7 @@
     "trending": false,
     "url": "https://github.com/fluid-cloudnative/fluid"
   },
-  {
-    "id": "flux-3-action",
+  "flux-3-action": {
     "added": "2026-09-27",
     "checked": "researched",
     "layer": "models",
@@ -609,8 +567,7 @@
     "trending": true,
     "url": "https://huggingface.co/blog/black-forest-labs/flux-3-action"
   },
-  {
-    "id": "flyte",
+  "flyte": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "mlops",
@@ -623,36 +580,7 @@
     "trending": false,
     "url": "https://github.com/flyteorg/flyte"
   },
-  {
-    "id": "garage",
-    "added": "2026-09-24",
-    "checked": "background",
-    "layer": "storage",
-    "license": "AGPL-3.0",
-    "name": "Garage",
-    "org": "Deuxfleurs",
-    "slot": "Object storage",
-    "status": "",
-    "summary": "Lightweight self-hosted S3-compatible object store for multi-node clusters, often named as a MinIO replacement.",
-    "trending": true,
-    "url": "https://garagehq.deuxfleurs.fr/"
-  },
-  {
-    "id": "garak",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "guardrails",
-    "license": "Apache-2.0",
-    "name": "garak",
-    "org": "NVIDIA",
-    "slot": "Red-teaming",
-    "status": "",
-    "summary": "LLM vulnerability scanner that probes models for jailbreaks, leakage and other failures.",
-    "trending": false,
-    "url": "https://github.com/NVIDIA/garak"
-  },
-  {
-    "id": "gaie",
+  "gaie": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "gateway",
@@ -665,8 +593,33 @@
     "trending": true,
     "url": "https://github.com/kubernetes-sigs/gateway-api-inference-extension"
   },
-  {
-    "id": "gemini-4-argon",
+  "garage": {
+    "added": "2026-09-24",
+    "checked": "background",
+    "layer": "storage",
+    "license": "AGPL-3.0",
+    "name": "Garage",
+    "org": "Deuxfleurs",
+    "slot": "Object storage",
+    "status": "",
+    "summary": "Lightweight self-hosted S3-compatible object store for multi-node clusters, often named as a MinIO replacement.",
+    "trending": true,
+    "url": "https://garagehq.deuxfleurs.fr/"
+  },
+  "garak": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "guardrails",
+    "license": "Apache-2.0",
+    "name": "garak",
+    "org": "NVIDIA",
+    "slot": "Red-teaming",
+    "status": "",
+    "summary": "LLM vulnerability scanner that probes models for jailbreaks, leakage and other failures.",
+    "trending": false,
+    "url": "https://github.com/NVIDIA/garak"
+  },
+  "gemini-4-argon": {
     "added": "2026-10-03",
     "checked": "researched",
     "layer": "models",
@@ -674,13 +627,39 @@
     "name": "Gemini 4 Argon",
     "org": "Google",
     "slot": "Closed frontier model",
-    "status": "Announced Sep 30, 2026",
+    "status": "GA Oct 13, 2026",
     "summary": "First Gemini 4 model, aimed at long-horizon coding, knowledge work and cyber defense, with a 1M-token context. Rolling out first to cyber defenders, then paid API and AI Ultra users at an introductory $2 input and $10 output per million tokens.",
     "trending": true,
     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/"
   },
-  {
-    "id": "gguf",
+  "gemini-4-carbon": {
+    "added": "2026-11-21",
+    "checked": "researched",
+    "layer": "models",
+    "license": "Proprietary, managed service",
+    "name": "Gemini 4 Carbon",
+    "org": "Google",
+    "slot": "Closed frontier model",
+    "status": "Released Nov 10, 2026",
+    "summary": "Top Gemini 4 tier for complex multi-step coding and open-ended science. Opened to all paid API customers on Nov 10 after a cyber-defender preview.",
+    "trending": true,
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+    "via": "Let's Data Science"
+  },
+  "gemini-4-neon": {
+    "added": "2026-11-21",
+    "checked": "researched",
+    "layer": "models",
+    "license": "Proprietary, managed service",
+    "name": "Gemini 4 Neon",
+    "org": "Google",
+    "slot": "Closed frontier model",
+    "status": "Released Nov 18, 2026",
+    "summary": "Mid-tier Gemini 4 model for coding, knowledge work and science, between Carbon and Hydrogen. 1M-token context at $3 input and $15 output per million tokens.",
+    "trending": true,
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+  },
+  "gguf": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "runtime",
@@ -694,8 +673,7 @@
     "url": "https://github.com/ggml-org/ggml/blob/master/docs/gguf.md",
     "via": "Inference Atlas"
   },
-  {
-    "id": "glm-5-2",
+  "glm-5-2": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "models",
@@ -708,8 +686,20 @@
     "trending": false,
     "url": "https://www.thundercompute.com/blog/best-open-source-llms"
   },
-  {
-    "id": "google-gemini-enterprise",
+  "google-ax": {
+    "added": "2026-09-23",
+    "checked": "researched",
+    "layer": "agents",
+    "license": "Apache-2.0",
+    "name": "AX",
+    "org": "Google",
+    "slot": "Agent orchestrator",
+    "status": "Open-sourced Sep 2026",
+    "summary": "Kubernetes-style orchestrator that treats agents as stateful actors, with Task, Workspace, Gateway and Model resources and sub-second suspend and resume while agents wait. Workspaces can declare MCP servers.",
+    "trending": true,
+    "url": "https://github.com/google/ax"
+  },
+  "google-gemini-enterprise": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "managed",
@@ -723,8 +713,7 @@
     "url": "https://cloud.google.com/products/gemini-enterprise-agent-platform",
     "via": "Inference Atlas"
   },
-  {
-    "id": "gpt-6",
+  "gpt-6": {
     "added": "2026-09-23",
     "checked": "researched",
     "layer": "models",
@@ -737,8 +726,7 @@
     "trending": true,
     "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna/"
   },
-  {
-    "id": "gpt-6-1-sol",
+  "gpt-6-1-sol": {
     "added": "2026-10-03",
     "checked": "researched",
     "layer": "models",
@@ -748,11 +736,37 @@
     "slot": "Closed frontier model",
     "status": "Released Sep 29, 2026",
     "summary": "Upgrade to GPT-6 Sol that OpenAI says nears GPT-6 Astra on coding at a fifth of the price. $2 input, $10 output and $0.10 cached input per million tokens, in the API, ChatGPT Work and Codex.",
-    "trending": true,
+    "trending": false,
     "url": "https://openai.com/index/introducing-gpt-6-1-sol/"
   },
-  {
-    "id": "gptcache",
+  "gpt-6-1-terra": {
+    "added": "2026-11-23",
+    "checked": "background",
+    "layer": "models",
+    "license": "Proprietary, managed service",
+    "name": "GPT-6.1 Terra",
+    "org": "OpenAI",
+    "slot": "Closed frontier model",
+    "status": "Released Oct 26, 2026",
+    "summary": "Low-cost GPT-6.1 tier with a 1.05M-token context at $1 input and $5 output per million tokens.",
+    "trending": false,
+    "url": "https://openai.com/index/introducing-gpt-6-1-terra/",
+    "via": "Digital Applied"
+  },
+  "gpt-6-2": {
+    "added": "2026-11-21",
+    "checked": "researched",
+    "layer": "models",
+    "license": "Proprietary, managed service",
+    "name": "GPT-6.2 (Astra and Sol)",
+    "org": "OpenAI",
+    "slot": "Closed frontier model",
+    "status": "Released Nov 17, 2026",
+    "summary": "Astra is the frontier model at $8 input and $40 output per million tokens, 20% below GPT-6 Astra. Sol is the everyday model at $2 and $10.",
+    "trending": true,
+    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol"
+  },
+  "gptcache": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "cache",
@@ -766,8 +780,7 @@
     "url": "https://github.com/zilliztech/GPTCache",
     "via": "Inference Atlas"
   },
-  {
-    "id": "gptqmodel",
+  "gptqmodel": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "runtime",
@@ -781,8 +794,20 @@
     "url": "https://github.com/ModelCloud/GPTQModel",
     "via": "Inference Atlas"
   },
-  {
-    "id": "grafana",
+  "gpu-operator": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "hardware",
+    "license": "Apache-2.0",
+    "name": "NVIDIA GPU Operator",
+    "org": "NVIDIA",
+    "slot": "",
+    "status": "",
+    "summary": "Kubernetes operator that installs drivers, the container toolkit and the device plugin on GPU nodes.",
+    "trending": false,
+    "url": "https://github.com/NVIDIA/gpu-operator"
+  },
+  "grafana": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "observability",
@@ -796,8 +821,7 @@
     "url": "https://grafana.com/",
     "via": "Inference Atlas"
   },
-  {
-    "id": "graphiti",
+  "graphiti": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "memory",
@@ -810,8 +834,7 @@
     "trending": false,
     "url": "https://github.com/getzep/graphiti"
   },
-  {
-    "id": "grok-4-7",
+  "grok-4-7": {
     "added": "2026-09-23",
     "checked": "researched",
     "layer": "models",
@@ -824,12 +847,11 @@
     "trending": false,
     "url": "https://x.ai/news/grok-4-7"
   },
-  {
-    "id": "grove",
+  "grove": {
     "added": "2026-09-23",
     "checked": "researched",
     "layer": "scheduling",
-    "license": "",
+    "license": "Apache-2.0",
     "name": "Grove",
     "org": "NVIDIA",
     "slot": "",
@@ -838,8 +860,7 @@
     "trending": true,
     "url": "https://github.com/ai-dynamo/grove"
   },
-  {
-    "id": "guardrails-ai",
+  "guardrails-ai": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "guardrails",
@@ -852,8 +873,7 @@
     "trending": false,
     "url": "https://github.com/guardrails-ai/guardrails"
   },
-  {
-    "id": "guidellm",
+  "guidellm": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "observability",
@@ -866,8 +886,21 @@
     "trending": false,
     "url": "https://github.com/vllm-project/guidellm"
   },
-  {
-    "id": "hami",
+  "gvisor": {
+    "added": "2026-11-23",
+    "checked": "background",
+    "layer": "agents",
+    "license": "Apache-2.0",
+    "name": "gVisor",
+    "org": "Google, CNCF",
+    "slot": "Agent sandbox",
+    "status": "CNCF Sandbox",
+    "summary": "User-space application kernel that intercepts system calls to isolate untrusted container and agent code.",
+    "trending": true,
+    "url": "https://gvisor.dev/",
+    "via": "KubeCon NA 2026"
+  },
+  "hami": {
     "added": "2026-09-23",
     "checked": "researched",
     "layer": "scheduling",
@@ -880,8 +913,7 @@
     "trending": true,
     "url": "https://github.com/Project-HAMi/HAMi"
   },
-  {
-    "id": "haystack",
+  "haystack": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "rag",
@@ -894,8 +926,7 @@
     "trending": false,
     "url": "https://github.com/deepset-ai/haystack"
   },
-  {
-    "id": "helicone",
+  "helicone": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "gateway",
@@ -909,37 +940,7 @@
     "url": "https://www.helicone.ai/",
     "via": "Inference Atlas"
   },
-  {
-    "id": "hicache",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "kv",
-    "license": "Apache-2.0",
-    "name": "HiCache",
-    "org": "SGLang project",
-    "slot": "KV offload tier",
-    "status": "Part of SGLang",
-    "summary": "Hierarchical cache in SGLang that extends prefix reuse from GPU memory to CPU memory and storage.",
-    "trending": true,
-    "url": "https://docs.sglang.io/docs/advanced_features/hicache",
-    "via": "Inference Atlas"
-  },
-  {
-    "id": "hf-hub",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "packaging",
-    "license": "Proprietary, managed service",
-    "name": "Hugging Face Hub",
-    "org": "Hugging Face",
-    "slot": "",
-    "status": "Managed service",
-    "summary": "The default place open models are published and downloaded from.",
-    "trending": false,
-    "url": "https://huggingface.co/models"
-  },
-  {
-    "id": "hf-endpoints",
+  "hf-endpoints": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "managed",
@@ -953,38 +954,20 @@
     "url": "https://endpoints.huggingface.co/",
     "via": "Inference Atlas"
   },
-  {
-    "id": "optimum",
+  "hf-hub": {
     "added": "2026-09-23",
     "checked": "background",
-    "layer": "runtime",
-    "license": "Apache-2.0",
-    "name": "Hugging Face Optimum",
+    "layer": "packaging",
+    "license": "Proprietary, managed service",
+    "name": "Hugging Face Hub",
     "org": "Hugging Face",
-    "slot": "Quantization & optimization",
-    "status": "",
-    "summary": "Exports and optimizes Transformers models for ONNX Runtime, OpenVINO and other hardware backends.",
+    "slot": "",
+    "status": "Managed service",
+    "summary": "The default place open models are published and downloaded from.",
     "trending": false,
-    "url": "https://github.com/huggingface/optimum",
-    "via": "Inference Atlas"
+    "url": "https://huggingface.co/models"
   },
-  {
-    "id": "tgi",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "engines",
-    "license": "Apache-2.0",
-    "name": "Hugging Face TGI",
-    "org": "Hugging Face",
-    "slot": "Inference engine",
-    "status": "",
-    "summary": "Text Generation Inference, Hugging Face's serving engine with continuous batching and tensor parallelism.",
-    "trending": false,
-    "url": "https://github.com/huggingface/text-generation-inference",
-    "via": "Inference Atlas"
-  },
-  {
-    "id": "hf-tokenizers",
+  "hf-tokenizers": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "input",
@@ -998,8 +981,48 @@
     "url": "https://github.com/huggingface/tokenizers",
     "via": "Inference Atlas"
   },
-  {
-    "id": "inference-perf",
+  "hicache": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "kv",
+    "license": "Apache-2.0",
+    "name": "HiCache",
+    "org": "SGLang project",
+    "slot": "KV offload tier",
+    "status": "Part of SGLang",
+    "summary": "Hierarchical cache in SGLang that extends prefix reuse from GPU memory to CPU memory and storage.",
+    "trending": true,
+    "url": "https://docs.sglang.io/docs/advanced_features/hicache",
+    "via": "Inference Atlas"
+  },
+  "huawei-oceanstor-m900": {
+    "added": "2026-09-27",
+    "checked": "researched",
+    "layer": "kv",
+    "license": "Proprietary",
+    "name": "OceanStor M900",
+    "org": "Huawei",
+    "slot": "KV offload tier",
+    "status": "Announced Sep 18, 2026",
+    "summary": "All-flash scale-out storage cluster built as a shared KV cache tier for Atlas SuperPoDs. Huawei cites 4 PB per cluster, 40 TB/s aggregate bandwidth and about 60 microsecond access.",
+    "trending": true,
+    "url": "https://www.blocksandfiles.com/flash/2026/09/18/huaweis-oceanstor-kv-cache-storage-for-hyper-scale-ai-data-centers/5297405"
+  },
+  "hy4-flash": {
+    "added": "2026-11-21",
+    "checked": "background",
+    "layer": "models",
+    "license": "Tencent Hy License 1.0",
+    "name": "Hy4 Flash",
+    "org": "Tencent",
+    "slot": "Open-weight frontier model",
+    "status": "Released Nov 16, 2026",
+    "summary": "224B total, 12B active multimodal MoE with a 1M-token context and a much smaller KV cache than Hy4. API launched Nov 16 and weights followed on Hugging Face.",
+    "trending": true,
+    "url": "https://www.startupresearcher.com/news/tencent-releases-hy4-flash-weights-for-local-deployment",
+    "via": "Startup Researcher"
+  },
+  "inference-perf": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "observability",
@@ -1012,8 +1035,34 @@
     "trending": false,
     "url": "https://github.com/kubernetes-sigs/inference-perf"
   },
-  {
-    "id": "inspect",
+  "inkling-2-mini": {
+    "added": "2026-11-21",
+    "checked": "background",
+    "layer": "models",
+    "license": "Apache-2.0 (reported)",
+    "name": "Inkling 2 Mini",
+    "org": "Thinking Machines Lab",
+    "slot": "Compact / edge model",
+    "status": "Released Nov 20, 2026",
+    "summary": "Looped MoE with 26.4B total and 3.4B active parameters, where the middle layers run three times per token. Native NVFP4 weights fit in about 20GB for local use.",
+    "trending": true,
+    "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
+    "via": "TestingCatalog"
+  },
+  "inkling-2-small": {
+    "added": "2026-11-23",
+    "checked": "researched",
+    "layer": "models",
+    "license": "Apache-2.0",
+    "name": "Inkling 2 Small",
+    "org": "Thinking Machines Lab",
+    "slot": "Open-weight frontier model",
+    "status": "Weights released Nov 12, 2026",
+    "summary": "594B total, 17B active MoE with image input and up to 1M context. Launched on Tinker Nov 5, weights posted to Hugging Face Nov 12.",
+    "trending": true,
+    "url": "https://thinkingmachines.ai/news/inkling-2-small/"
+  },
+  "inspect": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "eval",
@@ -1026,8 +1075,7 @@
     "trending": false,
     "url": "https://github.com/UKGovernmentBEIS/inspect_ai"
   },
-  {
-    "id": "ipex-llm",
+  "ipex-llm": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "runtime",
@@ -1041,8 +1089,7 @@
     "url": "https://github.com/intel/ipex-llm",
     "via": "Inference Atlas"
   },
-  {
-    "id": "jev",
+  "jev": {
     "added": "2026-09-23",
     "checked": "researched",
     "layer": "models",
@@ -1055,8 +1102,7 @@
     "trending": true,
     "url": "https://typesafe.ai/blog/introducing-system-one-models-and-jev"
   },
-  {
-    "id": "juicefs",
+  "juicefs": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "storage",
@@ -1069,22 +1115,20 @@
     "trending": false,
     "url": "https://github.com/juicedata/juicefs"
   },
-  {
-    "id": "kagent",
+  "kagent": {
     "added": "2026-09-23",
-    "checked": "background",
+    "checked": "researched",
     "layer": "agents",
     "license": "Apache-2.0",
     "name": "kagent",
     "org": "Solo.io",
     "slot": "",
-    "status": "CNCF Sandbox",
-    "summary": "Kubernetes-native framework that runs AI agents and their tools as cluster resources.",
+    "status": "CNCF Sandbox, v1.0 (Nov 10, 2026)",
+    "summary": "Kubernetes-native framework that runs AI agents and their tools as cluster resources. Version 1.0 runs on Agent Substrate and adds conversation checkpoints, approvals and credential injection.",
     "trending": true,
     "url": "https://github.com/kagent-dev/kagent"
   },
-  {
-    "id": "kai-scheduler",
+  "kai-scheduler": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "scheduling",
@@ -1097,8 +1141,7 @@
     "trending": false,
     "url": "https://github.com/NVIDIA/KAI-Scheduler"
   },
-  {
-    "id": "kaito",
+  "kaito": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "orchestration",
@@ -1111,8 +1154,7 @@
     "trending": false,
     "url": "https://github.com/kaito-project/kaito"
   },
-  {
-    "id": "karmada",
+  "karmada": {
     "added": "2026-09-23",
     "checked": "researched",
     "layer": "scheduling",
@@ -1125,8 +1167,7 @@
     "trending": true,
     "url": "https://github.com/karmada-io/karmada"
   },
-  {
-    "id": "keda",
+  "keda": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "scheduling",
@@ -1139,8 +1180,7 @@
     "trending": false,
     "url": "https://github.com/kedacore/keda"
   },
-  {
-    "id": "kimi-k3",
+  "kimi-k3": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "models",
@@ -1153,8 +1193,21 @@
     "trending": true,
     "url": "https://www.thundercompute.com/blog/best-open-source-llms"
   },
-  {
-    "id": "kitops",
+  "kimi-k3-1-pro": {
+    "added": "2026-11-23",
+    "checked": "background",
+    "layer": "models",
+    "license": "Kimi K3.1-Pro License (modified MIT)",
+    "name": "Kimi K3.1 Pro",
+    "org": "Moonshot AI",
+    "slot": "Open-weight frontier model",
+    "status": "Weights released Nov 2026",
+    "summary": "2.8T total, 104B active MoE with 1M context and image input, shipped as MXFP4 weights. API launched Oct 23, weights followed in early November.",
+    "trending": true,
+    "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+    "via": "TechNode"
+  },
+  "kitops": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "packaging",
@@ -1167,8 +1220,7 @@
     "trending": false,
     "url": "https://github.com/kitops-ml/kitops"
   },
-  {
-    "id": "knative",
+  "knative": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "scheduling",
@@ -1181,8 +1233,7 @@
     "trending": false,
     "url": "https://github.com/knative/serving"
   },
-  {
-    "id": "kong-ai-gateway",
+  "kong-ai-gateway": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "gateway",
@@ -1196,8 +1247,7 @@
     "url": "https://konghq.com/products/kong-ai-gateway",
     "via": "Inference Atlas"
   },
-  {
-    "id": "kserve",
+  "kserve": {
     "added": "2026-09-23",
     "checked": "researched",
     "layer": "orchestration",
@@ -1210,36 +1260,33 @@
     "trending": false,
     "url": "https://github.com/kserve/kserve"
   },
-  {
-    "id": "kubeflow",
+  "kubeflow": {
     "added": "2026-09-23",
-    "checked": "background",
+    "checked": "researched",
     "layer": "mlops",
     "license": "Apache-2.0",
     "name": "Kubeflow",
     "org": "Kubeflow community",
     "slot": "",
-    "status": "CNCF Incubating",
-    "summary": "ML platform on Kubernetes covering notebooks, pipelines, training operators and model serving through KServe.",
+    "status": "CNCF Graduated",
+    "summary": "ML platform on Kubernetes covering notebooks, pipelines, training operators and model serving through KServe. Graduated in the CNCF in Aug 2026.",
     "trending": false,
     "url": "https://github.com/kubeflow/kubeflow"
   },
-  {
-    "id": "kuberay",
+  "kuberay": {
     "added": "2026-09-23",
-    "checked": "background",
+    "checked": "researched",
     "layer": "mlops",
     "license": "Apache-2.0",
     "name": "KubeRay",
-    "org": "Ray project",
+    "org": "Ray project, CNCF",
     "slot": "",
-    "status": "",
-    "summary": "Operator that runs Ray clusters on Kubernetes for training, batch jobs and serving.",
-    "trending": false,
+    "status": "CNCF Sandbox",
+    "summary": "Operator that runs Ray clusters on Kubernetes for training, batch jobs and serving. Donated to the CNCF as a Sandbox project in Nov 2026.",
+    "trending": true,
     "url": "https://github.com/ray-project/kuberay"
   },
-  {
-    "id": "kubernetes",
+  "kubernetes": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "scheduling",
@@ -1252,8 +1299,7 @@
     "trending": false,
     "url": "https://github.com/kubernetes/kubernetes"
   },
-  {
-    "id": "kueue",
+  "kueue": {
     "added": "2026-09-23",
     "checked": "researched",
     "layer": "scheduling",
@@ -1266,8 +1312,7 @@
     "trending": false,
     "url": "https://github.com/kubernetes-sigs/kueue"
   },
-  {
-    "id": "kumo-tabular",
+  "kumo-tabular": {
     "added": "2026-10-03",
     "checked": "researched",
     "layer": "models",
@@ -1280,8 +1325,20 @@
     "trending": true,
     "url": "https://huggingface.co/nvidia/Kumo-Tabular"
   },
-  {
-    "id": "lancedb",
+  "kvbm": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "kv",
+    "license": "Apache-2.0",
+    "name": "Dynamo KVBM",
+    "org": "NVIDIA",
+    "slot": "KV cache manager",
+    "status": "Part of Dynamo",
+    "summary": "KV Block Manager inside Dynamo that tiers cache across GPU memory, CPU memory and storage.",
+    "trending": false,
+    "url": "https://github.com/ai-dynamo/dynamo"
+  },
+  "lancedb": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "rag",
@@ -1294,8 +1351,7 @@
     "trending": false,
     "url": "https://github.com/lancedb/lancedb"
   },
-  {
-    "id": "langchain-cache",
+  "langchain-cache": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "cache",
@@ -1309,8 +1365,7 @@
     "url": "https://docs.langchain.com/oss/javascript/integrations/llm_caching",
     "via": "Inference Atlas"
   },
-  {
-    "id": "langfuse",
+  "langfuse": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "observability",
@@ -1324,8 +1379,7 @@
     "url": "https://github.com/langfuse/langfuse",
     "via": "Inference Atlas"
   },
-  {
-    "id": "langgraph",
+  "langgraph": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "agents",
@@ -1338,22 +1392,7 @@
     "trending": true,
     "url": "https://github.com/langchain-ai/langgraph"
   },
-  {
-    "id": "lws",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "scheduling",
-    "license": "Apache-2.0",
-    "name": "LeaderWorkerSet",
-    "org": "Kubernetes SIG Apps",
-    "slot": "",
-    "status": "Kubernetes SIG",
-    "summary": "API for deploying one model replica across a group of pods, used for multi-node inference.",
-    "trending": false,
-    "url": "https://github.com/kubernetes-sigs/lws"
-  },
-  {
-    "id": "letta",
+  "letta": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "memory",
@@ -1366,8 +1405,7 @@
     "trending": false,
     "url": "https://github.com/letta-ai/letta"
   },
-  {
-    "id": "lfm2-5-vl-3b-dspark",
+  "lfm2-5-vl-3b-dspark": {
     "added": "2026-09-27",
     "checked": "researched",
     "layer": "engines",
@@ -1380,8 +1418,21 @@
     "trending": false,
     "url": "https://huggingface.co/LiquidAI/LFM2.5-VL-3B-DSpark"
   },
-  {
-    "id": "litellm",
+  "lfm3": {
+    "added": "2026-11-23",
+    "checked": "background",
+    "layer": "models",
+    "license": "LFM Open License 1.0",
+    "name": "LFM3",
+    "org": "Liquid AI",
+    "slot": "Compact / edge model",
+    "status": "Released Oct 27, 2026",
+    "summary": "Family of seven small text, audio and omni models built for on-device use. The 1.7B text model has a 256K context.",
+    "trending": true,
+    "url": "https://www.liquid.ai/blog/lfm3",
+    "via": "Digital Applied"
+  },
+  "litellm": {
     "added": "2026-09-23",
     "checked": "researched",
     "layer": "gateway",
@@ -1394,36 +1445,7 @@
     "trending": true,
     "url": "https://github.com/BerriAI/litellm"
   },
-  {
-    "id": "llama-guard",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "guardrails",
-    "license": "Llama community license",
-    "name": "Llama Guard",
-    "org": "Meta",
-    "slot": "Guardrail",
-    "status": "",
-    "summary": "Classifier models that label prompts and responses against a safety policy.",
-    "trending": false,
-    "url": "https://github.com/meta-llama/PurpleLlama"
-  },
-  {
-    "id": "llama-factory",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "finetune",
-    "license": "Apache-2.0",
-    "name": "LLaMA-Factory",
-    "org": "hiyouga",
-    "slot": "Fine-tuning",
-    "status": "",
-    "summary": "Web UI and CLI for fine-tuning over a hundred model families.",
-    "trending": false,
-    "url": "https://github.com/hiyouga/LLaMA-Factory"
-  },
-  {
-    "id": "llama-cpp",
+  "llama-cpp": {
     "added": "2026-09-23",
     "checked": "researched",
     "layer": "runtime",
@@ -1436,8 +1458,33 @@
     "trending": false,
     "url": "https://github.com/ggml-org/llama.cpp"
   },
-  {
-    "id": "llamaindex",
+  "llama-factory": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "finetune",
+    "license": "Apache-2.0",
+    "name": "LLaMA-Factory",
+    "org": "hiyouga",
+    "slot": "Fine-tuning",
+    "status": "",
+    "summary": "Web UI and CLI for fine-tuning over a hundred model families.",
+    "trending": false,
+    "url": "https://github.com/hiyouga/LLaMA-Factory"
+  },
+  "llama-guard": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "guardrails",
+    "license": "Llama community license",
+    "name": "Llama Guard",
+    "org": "Meta",
+    "slot": "Guardrail",
+    "status": "",
+    "summary": "Classifier models that label prompts and responses against a safety policy.",
+    "trending": false,
+    "url": "https://github.com/meta-llama/PurpleLlama"
+  },
+  "llamaindex": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "rag",
@@ -1450,22 +1497,7 @@
     "trending": false,
     "url": "https://github.com/run-llama/llama_index"
   },
-  {
-    "id": "llm-guard",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "guardrails",
-    "license": "MIT",
-    "name": "LLM Guard",
-    "org": "Protect AI",
-    "slot": "Guardrail",
-    "status": "",
-    "summary": "Scanners for prompt injection, secrets, PII and toxic content on inputs and outputs.",
-    "trending": false,
-    "url": "https://github.com/protectai/llm-guard"
-  },
-  {
-    "id": "llm-d",
+  "llm-d": {
     "added": "2026-09-23",
     "checked": "researched",
     "layer": "orchestration",
@@ -1473,13 +1505,12 @@
     "name": "llm-d",
     "org": "Red Hat, Google Cloud, IBM Research, CoreWeave, NVIDIA",
     "slot": "Distributed serving",
-    "status": "CNCF Sandbox",
-    "summary": "Kubernetes-native distributed inference stack with an inference scheduler, prefill/decode disaggregation and hierarchical KV-cache offload, running vLLM underneath. Launched May 2025.",
+    "status": "CNCF Sandbox, v1.0",
+    "summary": "Kubernetes-native distributed inference stack with an inference scheduler, prefill/decode disaggregation and hierarchical KV-cache offload, running vLLM underneath. v1.0 (Oct 20, 2026) adds multi-tenant flow control, router HA and a stable v1 config API.",
     "trending": true,
     "url": "https://github.com/llm-d/llm-d"
   },
-  {
-    "id": "llm-d-kv-cache",
+  "llm-d-kv-cache": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "kv",
@@ -1493,8 +1524,20 @@
     "url": "https://github.com/llm-d/llm-d-kv-cache",
     "via": "Inference Atlas"
   },
-  {
-    "id": "llmlingua",
+  "llm-guard": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "guardrails",
+    "license": "MIT",
+    "name": "LLM Guard",
+    "org": "Protect AI",
+    "slot": "Guardrail",
+    "status": "",
+    "summary": "Scanners for prompt injection, secrets, PII and toxic content on inputs and outputs.",
+    "trending": false,
+    "url": "https://github.com/protectai/llm-guard"
+  },
+  "llmlingua": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "input",
@@ -1508,8 +1551,7 @@
     "url": "https://github.com/microsoft/LLMLingua",
     "via": "Inference Atlas"
   },
-  {
-    "id": "lm-eval-harness",
+  "lm-eval-harness": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "eval",
@@ -1522,8 +1564,7 @@
     "trending": false,
     "url": "https://github.com/EleutherAI/lm-evaluation-harness"
   },
-  {
-    "id": "lmcache",
+  "lmcache": {
     "added": "2026-09-23",
     "checked": "researched",
     "layer": "kv",
@@ -1536,8 +1577,7 @@
     "trending": true,
     "url": "https://github.com/LMCache/LMCache"
   },
-  {
-    "id": "lmdeploy",
+  "lmdeploy": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "engines",
@@ -1550,8 +1590,7 @@
     "trending": false,
     "url": "https://github.com/InternLM/lmdeploy"
   },
-  {
-    "id": "lustre",
+  "lustre": {
     "added": "2026-09-24",
     "checked": "background",
     "layer": "storage",
@@ -1564,8 +1603,33 @@
     "trending": false,
     "url": "https://www.lustre.org/"
   },
-  {
-    "id": "medusa",
+  "lws": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "scheduling",
+    "license": "Apache-2.0",
+    "name": "LeaderWorkerSet",
+    "org": "Kubernetes SIG Apps",
+    "slot": "",
+    "status": "Kubernetes SIG",
+    "summary": "API for deploying one model replica across a group of pods, used for multi-node inference.",
+    "trending": false,
+    "url": "https://github.com/kubernetes-sigs/lws"
+  },
+  "mcp": {
+    "added": "2026-09-23",
+    "checked": "researched",
+    "layer": "agents",
+    "license": "Open spec",
+    "name": "Model Context Protocol",
+    "org": "Anthropic, now Agentic AI Foundation (Linux Foundation)",
+    "slot": "Agent protocol",
+    "status": "AAIF (Linux Foundation)",
+    "summary": "Open protocol that connects agents to tools and data through one client-server interface.",
+    "trending": true,
+    "url": "https://github.com/modelcontextprotocol/modelcontextprotocol"
+  },
+  "medusa": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "engines",
@@ -1578,8 +1642,7 @@
     "trending": false,
     "url": "https://github.com/FasterDecoding/Medusa"
   },
-  {
-    "id": "mem0",
+  "mem0": {
     "added": "2026-09-23",
     "checked": "researched",
     "layer": "memory",
@@ -1592,8 +1655,35 @@
     "trending": true,
     "url": "https://github.com/mem0ai/mem0"
   },
-  {
-    "id": "microsoft-foundry",
+  "mercury-3": {
+    "added": "2026-11-23",
+    "checked": "background",
+    "layer": "models",
+    "license": "Proprietary, managed service",
+    "name": "Mercury 3",
+    "org": "Inception",
+    "slot": "Diffusion language model",
+    "status": "Released Oct 19, 2026",
+    "summary": "Diffusion language model that generates tokens in parallel instead of one at a time. API only.",
+    "trending": false,
+    "url": "https://www.inceptionlabs.ai/blog/introducing-mercury-3",
+    "via": "Digital Applied"
+  },
+  "microsoft-decision-1-1": {
+    "added": "2026-11-21",
+    "checked": "background",
+    "layer": "models",
+    "license": "Proprietary, managed service",
+    "name": "Microsoft Decision 1.1",
+    "org": "Microsoft",
+    "slot": "Decision model",
+    "status": "GA Nov 17, 2026",
+    "summary": "Decision model in Foundry, now GA. Microsoft says it is over 2x faster than v1 at the same price.",
+    "trending": true,
+    "url": "https://www.notebookcheck.net/Microsoft-expands-Foundry-model-router-at-Ignite-2026-as-costs-climb.1453248.0.html",
+    "via": "Notebookcheck"
+  },
+  "microsoft-foundry": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "managed",
@@ -1607,8 +1697,7 @@
     "url": "https://azure.microsoft.com/products/ai-foundry",
     "via": "Inference Atlas"
   },
-  {
-    "id": "milvus",
+  "milvus": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "rag",
@@ -1621,8 +1710,7 @@
     "trending": false,
     "url": "https://github.com/milvus-io/milvus"
   },
-  {
-    "id": "mimo-v2-6",
+  "mimo-v2-6": {
     "added": "2026-09-27",
     "checked": "researched",
     "layer": "models",
@@ -1635,8 +1723,7 @@
     "trending": true,
     "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL"
   },
-  {
-    "id": "mineru",
+  "mineru": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "ingestion",
@@ -1649,8 +1736,21 @@
     "trending": false,
     "url": "https://github.com/opendatalab/MinerU"
   },
-  {
-    "id": "minio",
+  "minimax-m3-1-flash": {
+    "added": "2026-11-23",
+    "checked": "background",
+    "layer": "models",
+    "license": "MiniMax Community License",
+    "name": "MiniMax M3.1 Flash",
+    "org": "MiniMax",
+    "slot": "Open-weight frontier model",
+    "status": "Released Oct 19, 2026",
+    "summary": "Fast MiniMax model with a 1M-token context. Launched Oct 19 with weights uploaded Oct 23.",
+    "trending": false,
+    "url": "https://www.minimax.io/blog/minimax-m31f",
+    "via": "Digital Applied"
+  },
+  "minio": {
     "added": "2026-09-24",
     "checked": "researched",
     "layer": "storage",
@@ -1663,22 +1763,20 @@
     "trending": false,
     "url": "https://github.com/minio/minio"
   },
-  {
-    "id": "mistral-large-4",
+  "mistral-large-4": {
     "added": "2026-10-08",
-    "checked": "researched",
+    "checked": "background",
     "layer": "models",
-    "license": "Open weights (license not yet announced)",
+    "license": "Mistral Ecosystem Open-Weight License (modified MIT)",
     "name": "Mistral Large 4",
     "org": "Mistral AI",
     "slot": "Open-weight frontier model",
-    "status": "Preview Oct 6, 2026",
-    "summary": "Multimodal hybrid instruct and reasoning MoE with 1T total and 49B active parameters, trained in Mistral's European datacenters. Preview API now, open weights due at the end of October.",
+    "status": "Weights released Oct 29, 2026",
+    "summary": "Multimodal hybrid instruct and reasoning MoE with 1T total and about 49B active parameters, trained in Mistral's European datacenters. Preview API on Oct 6, open weights on Oct 29.",
     "trending": true,
     "url": "https://mistral.ai/news/mistral-large-4/"
   },
-  {
-    "id": "mistral-small-4",
+  "mistral-small-4": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "models",
@@ -1691,8 +1789,7 @@
     "trending": false,
     "url": "https://www.thundercompute.com/blog/best-open-source-llms"
   },
-  {
-    "id": "mlflow",
+  "mlflow": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "mlops",
@@ -1705,8 +1802,7 @@
     "trending": false,
     "url": "https://github.com/mlflow/mlflow"
   },
-  {
-    "id": "mlx",
+  "mlx": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "runtime",
@@ -1720,794 +1816,7 @@
     "url": "https://github.com/ml-explore/mlx",
     "via": "Inference Atlas"
   },
-  {
-    "id": "mcp",
-    "added": "2026-09-23",
-    "checked": "researched",
-    "layer": "agents",
-    "license": "Open spec",
-    "name": "Model Context Protocol",
-    "org": "Anthropic, now Agentic AI Foundation (Linux Foundation)",
-    "slot": "Agent protocol",
-    "status": "AAIF (Linux Foundation)",
-    "summary": "Open protocol that connects agents to tools and data through one client-server interface.",
-    "trending": true,
-    "url": "https://github.com/modelcontextprotocol/modelcontextprotocol"
-  },
-  {
-    "id": "modelpack",
-    "added": "2026-09-23",
-    "checked": "researched",
-    "layer": "packaging",
-    "license": "Apache-2.0",
-    "name": "ModelPack",
-    "org": "CNCF",
-    "slot": "OCI model packaging",
-    "status": "CNCF Sandbox",
-    "summary": "Open spec for packaging, distributing and running AI models as OCI artifacts in cloud-native environments.",
-    "trending": true,
-    "url": "https://github.com/modelpack/model-spec"
-  },
-  {
-    "id": "mooncake",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "kv",
-    "license": "Apache-2.0",
-    "name": "Mooncake",
-    "org": "Moonshot AI and Tsinghua",
-    "slot": "KV cache store",
-    "status": "",
-    "summary": "KV-cache-centric disaggregated serving architecture with a transfer engine and a distributed cache store.",
-    "trending": false,
-    "url": "https://github.com/kvcache-ai/Mooncake"
-  },
-  {
-    "id": "nccl",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "hardware",
-    "license": "BSD-3-Clause",
-    "name": "NCCL",
-    "org": "NVIDIA",
-    "slot": "Collective comms",
-    "status": "",
-    "summary": "GPU collective communication library behind tensor-parallel and multi-node inference and training.",
-    "trending": false,
-    "url": "https://github.com/NVIDIA/nccl"
-  },
-  {
-    "id": "nemo-guardrails",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "guardrails",
-    "license": "Apache-2.0",
-    "name": "NeMo Guardrails",
-    "org": "NVIDIA",
-    "slot": "Guardrail",
-    "status": "",
-    "summary": "Programmable rails that block topics, jailbreaks and unsafe output around an LLM app.",
-    "trending": false,
-    "url": "https://github.com/NVIDIA/NeMo-Guardrails"
-  },
-  {
-    "id": "switchyard",
-    "added": "2026-09-23",
-    "checked": "researched",
-    "layer": "gateway",
-    "license": "Apache-2.0",
-    "name": "NeMo Switchyard",
-    "org": "NVIDIA",
-    "slot": "LLM gateway",
-    "status": "Pre-alpha",
-    "summary": "Rust proxy and library that routes LLM traffic across models and providers and translates between OpenAI Chat, OpenAI Responses and Anthropic Messages. Routing modes include random, LLM classifier, stage router and escalation.",
-    "trending": true,
-    "url": "https://github.com/NVIDIA-NeMo/Switchyard"
-  },
-  {
-    "id": "nemotron-3-5-lightning",
-    "added": "2026-09-23",
-    "checked": "researched",
-    "layer": "models",
-    "license": "NVIDIA open model license",
-    "name": "Nemotron 3.5 Lightning",
-    "org": "NVIDIA",
-    "slot": "Compact / edge model",
-    "status": "Released Aug 11, 2026",
-    "summary": "30B mixture-of-experts open model tuned for fast, long-running agent workloads. Launched alongside NeMo Switchyard.",
-    "trending": true,
-    "url": "https://blogs.nvidia.com/blog/nemotron-lightning-switchyard-rtx-dgx/"
-  },
-  {
-    "id": "nixl",
-    "added": "2026-09-23",
-    "checked": "researched",
-    "layer": "kv",
-    "license": "",
-    "name": "NIXL",
-    "org": "NVIDIA",
-    "slot": "KV transfer",
-    "status": "",
-    "summary": "Transfer library for fast GPU-to-GPU and GPU-to-storage data movement. Ships KV cache between prefill and decode workers.",
-    "trending": true,
-    "url": "https://github.com/ai-dynamo/nixl"
-  },
-  {
-    "id": "nodewright",
-    "added": "2026-09-27",
-    "checked": "researched",
-    "layer": "hardware",
-    "license": "Apache-2.0",
-    "name": "NodeWright",
-    "org": "NVIDIA",
-    "slot": "",
-    "status": "Renamed from Skyhook Sep 23, 2026",
-    "summary": "Kubernetes operator that declaratively manages host OS settings, packages and kernel tuning across GPU node fleets without disrupting workloads. Formerly Skyhook.",
-    "trending": false,
-    "url": "https://github.com/NVIDIA/nodewright"
-  },
-  {
-    "id": "nvidia-cmx",
-    "added": "2026-09-24",
-    "checked": "background",
-    "layer": "kv",
-    "license": "Proprietary",
-    "name": "NVIDIA CMX (Inference Context Memory Storage)",
-    "org": "NVIDIA",
-    "slot": "KV offload tier",
-    "status": "Announced Jan 2026",
-    "summary": "An Ethernet-attached flash tier for KV cache, between GPU memory and bulk storage, built on BlueField-4. Storage vendors including VAST, WEKA, DDN and NetApp are shipping products for it.",
-    "trending": true,
-    "url": "https://nvidianews.nvidia.com/news/nvidia-bluefield-4-powers-new-class-of-ai-native-storage-infrastructure-for-the-next-frontier-of-ai"
-  },
-  {
-    "id": "dynamo",
-    "added": "2026-09-23",
-    "checked": "researched",
-    "layer": "orchestration",
-    "license": "Apache-2.0",
-    "name": "NVIDIA Dynamo",
-    "org": "NVIDIA",
-    "slot": "Distributed serving",
-    "status": "v1.5.0 (Sep 18, 2026)",
-    "summary": "Distributed inference framework that splits prefill and decode across GPUs, routes by KV-cache locality and manages GPU memory tiers. Works with vLLM, SGLang and TensorRT-LLM. v1.5.0 added pluggable router policies and tiered KV indexing.",
-    "trending": true,
-    "url": "https://github.com/ai-dynamo/dynamo"
-  },
-  {
-    "id": "gpu-operator",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "hardware",
-    "license": "Apache-2.0",
-    "name": "NVIDIA GPU Operator",
-    "org": "NVIDIA",
-    "slot": "",
-    "status": "",
-    "summary": "Kubernetes operator that installs drivers, the container toolkit and the device plugin on GPU nodes.",
-    "trending": false,
-    "url": "https://github.com/NVIDIA/gpu-operator"
-  },
-  {
-    "id": "network-operator",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "hardware",
-    "license": "Apache-2.0",
-    "name": "NVIDIA Network Operator",
-    "org": "NVIDIA",
-    "slot": "",
-    "status": "",
-    "summary": "Kubernetes operator that sets up RDMA, SR-IOV and GPUDirect networking on GPU nodes.",
-    "trending": false,
-    "url": "https://github.com/Mellanox/network-operator"
-  },
-  {
-    "id": "nvidia-nim",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "managed",
-    "license": "Proprietary, managed service",
-    "name": "NVIDIA NIM",
-    "org": "NVIDIA",
-    "slot": "Managed endpoint",
-    "status": "Commercial",
-    "summary": "Prebuilt inference containers with tuned engines per model, run on your own GPUs or through NVIDIA's API.",
-    "trending": false,
-    "url": "https://www.nvidia.com/en-us/ai/",
-    "via": "Inference Atlas"
-  },
-  {
-    "id": "triton",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "engines",
-    "license": "BSD-3-Clause",
-    "name": "NVIDIA Triton",
-    "org": "NVIDIA",
-    "slot": "Inference engine",
-    "status": "",
-    "summary": "General inference server that hosts models from many frameworks, with TensorRT-LLM and vLLM backends for LLMs.",
-    "trending": false,
-    "url": "https://github.com/triton-inference-server/server",
-    "via": "Inference Atlas"
-  },
-  {
-    "id": "huawei-oceanstor-m900",
-    "added": "2026-09-27",
-    "checked": "researched",
-    "layer": "kv",
-    "license": "Proprietary",
-    "name": "OceanStor M900",
-    "org": "Huawei",
-    "slot": "KV offload tier",
-    "status": "Announced Sep 18, 2026",
-    "summary": "All-flash scale-out storage cluster built as a shared KV cache tier for Atlas SuperPoDs. Huawei cites 4 PB per cluster, 40 TB/s aggregate bandwidth and about 60 microsecond access.",
-    "trending": true,
-    "url": "https://www.blocksandfiles.com/flash/2026/09/18/huaweis-oceanstor-kv-cache-storage-for-hyper-scale-ai-data-centers/5297405"
-  },
-  {
-    "id": "oci-generative-ai",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "managed",
-    "license": "Proprietary, managed service",
-    "name": "OCI Generative AI",
-    "org": "Oracle Cloud Infrastructure",
-    "slot": "Managed endpoint",
-    "status": "Managed service",
-    "summary": "OCI service with on-demand and dedicated AI clusters for hosted foundation models.",
-    "trending": false,
-    "url": "https://www.oracle.com/artificial-intelligence/generative-ai/generative-ai-service/",
-    "via": "Inference Atlas"
-  },
-  {
-    "id": "ollama",
-    "added": "2026-09-23",
-    "checked": "researched",
-    "layer": "runtime",
-    "license": "MIT",
-    "name": "Ollama",
-    "org": "Ollama",
-    "slot": "Local runtime",
-    "status": "v0.40.0",
-    "summary": "One-command local model runner with a simple API and model library. Runs supported models on MLX by default on Apple Silicon and serves decision models such as Clef.",
-    "trending": true,
-    "url": "https://github.com/ollama/ollama",
-    "via": "Inference Atlas"
-  },
-  {
-    "id": "onnxruntime-genai",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "runtime",
-    "license": "MIT",
-    "name": "ONNX Runtime GenAI",
-    "org": "Microsoft",
-    "slot": "Local runtime",
-    "status": "",
-    "summary": "Generation loop on top of ONNX Runtime for running LLMs on CPUs, GPUs and NPUs.",
-    "trending": false,
-    "url": "https://github.com/microsoft/onnxruntime-genai",
-    "via": "Inference Atlas"
-  },
-  {
-    "id": "ocm",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "scheduling",
-    "license": "Apache-2.0",
-    "name": "Open Cluster Management",
-    "org": "CNCF",
-    "slot": "Multi-cluster",
-    "status": "CNCF Sandbox",
-    "summary": "Hub-and-spoke management and placement across a fleet of clusters.",
-    "trending": false,
-    "url": "https://github.com/open-cluster-management-io/ocm"
-  },
-  {
-    "id": "openai-evals",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "eval",
-    "license": "MIT",
-    "name": "OpenAI Evals",
-    "org": "OpenAI",
-    "slot": "Model benchmark",
-    "status": "",
-    "summary": "Framework and registry of evals for testing model behavior.",
-    "trending": false,
-    "url": "https://github.com/openai/evals"
-  },
-  {
-    "id": "opencost",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "observability",
-    "license": "Apache-2.0",
-    "name": "OpenCost",
-    "org": "CNCF",
-    "slot": "Cost",
-    "status": "CNCF Incubating",
-    "summary": "Allocates Kubernetes and GPU costs to namespaces, teams and workloads.",
-    "trending": false,
-    "url": "https://github.com/opencost/opencost"
-  },
-  {
-    "id": "openlit",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "observability",
-    "license": "Apache-2.0",
-    "name": "OpenLIT",
-    "org": "OpenLIT",
-    "slot": "LLM observability",
-    "status": "",
-    "summary": "OpenTelemetry-native tracing and metrics for LLM apps and GPUs.",
-    "trending": false,
-    "url": "https://github.com/openlit/openlit",
-    "via": "Inference Atlas"
-  },
-  {
-    "id": "openrlhf",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "finetune",
-    "license": "Apache-2.0",
-    "name": "OpenRLHF",
-    "org": "OpenRLHF",
-    "slot": "RL post-training",
-    "status": "",
-    "summary": "Ray and vLLM based framework for RLHF and reasoning-style RL at scale.",
-    "trending": false,
-    "url": "https://github.com/OpenRLHF/OpenRLHF"
-  },
-  {
-    "id": "openrouter",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "gateway",
-    "license": "Proprietary, managed service",
-    "name": "OpenRouter",
-    "org": "OpenRouter",
-    "slot": "Model router",
-    "status": "Managed service",
-    "summary": "Hosted API that exposes hundreds of models from many providers behind one endpoint and bill.",
-    "trending": false,
-    "url": "https://openrouter.ai/",
-    "via": "Inference Atlas"
-  },
-  {
-    "id": "nvidia-openshell",
-    "added": "2026-10-03",
-    "checked": "researched",
-    "layer": "agents",
-    "license": "Apache-2.0",
-    "name": "OpenShell",
-    "org": "NVIDIA",
-    "slot": "Agent sandbox",
-    "status": "v0.1.0 (Sep 28, 2026)",
-    "summary": "Runtime for fleets of autonomous agents with kernel-level sandboxing, declarative YAML policies for files, network and credentials, and Kubernetes deployment.",
-    "trending": true,
-    "url": "https://github.com/NVIDIA/OpenShell",
-    "via": "GitHub trending"
-  },
-  {
-    "id": "opentelemetry",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "observability",
-    "license": "Apache-2.0",
-    "name": "OpenTelemetry",
-    "org": "CNCF",
-    "slot": "",
-    "status": "CNCF Incubating",
-    "summary": "Vendor-neutral traces, metrics and logs, with GenAI conventions that cover LLM calls.",
-    "trending": false,
-    "url": "https://github.com/open-telemetry"
-  },
-  {
-    "id": "openvino-genai",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "runtime",
-    "license": "Apache-2.0",
-    "name": "OpenVINO GenAI",
-    "org": "Intel",
-    "slot": "Local runtime",
-    "status": "",
-    "summary": "Runs generative models on Intel CPUs, GPUs and NPUs through OpenVINO.",
-    "trending": false,
-    "url": "https://github.com/openvinotoolkit/openvino.genai",
-    "via": "Inference Atlas"
-  },
-  {
-    "id": "openxla",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "hardware",
-    "license": "Apache-2.0",
-    "name": "OpenXLA",
-    "org": "OpenXLA community",
-    "slot": "Accelerator runtime",
-    "status": "",
-    "summary": "Compiler stack behind TPUs and other accelerators, used by JAX and PyTorch/XLA.",
-    "trending": false,
-    "url": "https://github.com/openxla/xla"
-  },
-  {
-    "id": "outlines",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "input",
-    "license": "Apache-2.0",
-    "name": "Outlines",
-    "org": ".txt (dottxt)",
-    "slot": "Structured output",
-    "status": "",
-    "summary": "Constrains generation to a regex, JSON schema or grammar so the output always parses.",
-    "trending": false,
-    "url": "https://github.com/dottxt-ai/outlines",
-    "via": "Inference Atlas"
-  },
-  {
-    "id": "paddleocr",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "ingestion",
-    "license": "Apache-2.0",
-    "name": "PaddleOCR",
-    "org": "Baidu PaddlePaddle",
-    "slot": "Document parser",
-    "status": "",
-    "summary": "OCR and document-structure toolkit covering many languages.",
-    "trending": false,
-    "url": "https://github.com/PaddlePaddle/PaddleOCR"
-  },
-  {
-    "id": "pagedattention",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "kv",
-    "license": "Apache-2.0",
-    "name": "PagedAttention",
-    "org": "vLLM project",
-    "slot": "Engine KV primitive",
-    "status": "Part of vLLM",
-    "summary": "Stores KV cache in fixed-size blocks like virtual memory pages, so memory is not wasted and prefixes can be shared. Core of vLLM.",
-    "trending": false,
-    "url": "https://docs.vllm.ai/en/latest/design/paged_attention/",
-    "via": "Inference Atlas"
-  },
-  {
-    "id": "personal-agent-protocol",
-    "added": "2026-10-08",
-    "checked": "researched",
-    "layer": "agents",
-    "license": "Open spec (license not yet stated)",
-    "name": "Personal Agent Protocol",
-    "org": "Sierra and Meta",
-    "slot": "Agent protocol",
-    "status": "Announced Oct 6, 2026",
-    "summary": "Proposed open standard for how personal agents sign in to businesses over OAuth and what they may do there. A v0.1 spec and reference implementation are planned for later in October.",
-    "trending": true,
-    "url": "https://sierra.ai/blog/introducing-personal-agent-protocol"
-  },
-  {
-    "id": "pgvector",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "rag",
-    "license": "PostgreSQL License",
-    "name": "pgvector",
-    "org": "pgvector community",
-    "slot": "Vector database",
-    "status": "",
-    "summary": "Postgres extension that adds vector columns and nearest-neighbor indexes.",
-    "trending": false,
-    "url": "https://github.com/pgvector/pgvector"
-  },
-  {
-    "id": "portkey",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "gateway",
-    "license": "MIT (gateway)",
-    "name": "Portkey",
-    "org": "Portkey",
-    "slot": "LLM gateway",
-    "status": "",
-    "summary": "AI gateway with retries, fallbacks, caching and guardrails, offered open source and as a hosted service.",
-    "trending": false,
-    "url": "https://portkey.ai/",
-    "via": "Inference Atlas"
-  },
-  {
-    "id": "prime-inference",
-    "added": "2026-10-03",
-    "checked": "researched",
-    "layer": "managed",
-    "license": "Proprietary, managed service",
-    "name": "Prime Inference",
-    "org": "Prime Intellect",
-    "slot": "Managed endpoint",
-    "status": "Launched Oct 2, 2026",
-    "summary": "Serverless and reserved-capacity endpoints for open frontier models such as GLM-5.3 on Prime Intellect's own GPUs. Built on Dynamo, vLLM, Mooncake and FlashInfer, with an OpenAI-compatible API.",
-    "trending": true,
-    "url": "https://www.primeintellect.ai/blog/prime-inference"
-  },
-  {
-    "id": "prometheus",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "observability",
-    "license": "Apache-2.0",
-    "name": "Prometheus",
-    "org": "CNCF",
-    "slot": "",
-    "status": "CNCF Graduated",
-    "summary": "Metrics system that most inference servers export to, Switchyard included.",
-    "trending": false,
-    "url": "https://github.com/prometheus/prometheus"
-  },
-  {
-    "id": "promptfoo",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "eval",
-    "license": "MIT",
-    "name": "promptfoo",
-    "org": "Promptfoo",
-    "slot": "App eval",
-    "status": "",
-    "summary": "CLI for testing prompts and apps against assertions, and for red-teaming them.",
-    "trending": false,
-    "url": "https://github.com/promptfoo/promptfoo"
-  },
-  {
-    "id": "qdrant",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "rag",
-    "license": "Apache-2.0",
-    "name": "Qdrant",
-    "org": "Qdrant",
-    "slot": "Vector database",
-    "status": "",
-    "summary": "Rust vector database with payload filtering and quantization.",
-    "trending": false,
-    "url": "https://github.com/qdrant/qdrant"
-  },
-  {
-    "id": "qwen3-8",
-    "added": "2026-09-23",
-    "checked": "researched",
-    "layer": "models",
-    "license": "Apache-2.0",
-    "name": "Qwen3.8",
-    "org": "Alibaba Qwen",
-    "slot": "Open-weight frontier model",
-    "status": "Released Aug 14, 2026",
-    "summary": "Open-weight family with a 27B dense multimodal model and a 2.4T mixture-of-experts model (95B active). 262K native context. Bonsai 2 27B is built on the 27B.",
-    "trending": true,
-    "url": "https://the-decoder.com/alibabas-qwen-team-releases-qwen-3-8-models-with-open-weights-under-the-apache-2-0-license/"
-  },
-  {
-    "id": "qwen3-8-omni-flash",
-    "added": "2026-09-27",
-    "checked": "researched",
-    "layer": "models",
-    "license": "Proprietary, managed service",
-    "name": "Qwen3.8-Omni-Flash",
-    "org": "Alibaba Qwen",
-    "slot": "Omni-modal model",
-    "status": "Released Sep 18, 2026",
-    "summary": "API-only omni-modal model that takes text, image, audio and video with 1M-token context and returns text. No open weights at launch.",
-    "trending": false,
-    "url": "https://qwen.ai/blog?id=qwen3.8-omni-flash"
-  },
-  {
-    "id": "radixattention",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "kv",
-    "license": "Apache-2.0",
-    "name": "RadixAttention",
-    "org": "SGLang project",
-    "slot": "Engine KV primitive",
-    "status": "Part of SGLang",
-    "summary": "Keeps KV cache in a radix tree so any shared prompt prefix is reused automatically. Core of SGLang.",
-    "trending": false,
-    "url": "https://docs.sglang.io/",
-    "via": "Inference Atlas"
-  },
-  {
-    "id": "ragas",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "eval",
-    "license": "Apache-2.0",
-    "name": "RAGAS",
-    "org": "Exploding Gradients",
-    "slot": "App eval",
-    "status": "",
-    "summary": "Metrics for RAG pipelines such as faithfulness, context precision and answer relevance.",
-    "trending": false,
-    "url": "https://github.com/explodinggradients/ragas"
-  },
-  {
-    "id": "ray-serve",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "orchestration",
-    "license": "Apache-2.0",
-    "name": "Ray Serve",
-    "org": "Anyscale, PyTorch Foundation",
-    "slot": "Model serving platform",
-    "status": "PyTorch Foundation",
-    "summary": "Python-first serving library on Ray with autoscaling and model composition, and a vLLM integration.",
-    "trending": false,
-    "url": "https://github.com/ray-project/ray"
-  },
-  {
-    "id": "rccl",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "hardware",
-    "license": "BSD-3-Clause",
-    "name": "RCCL",
-    "org": "AMD",
-    "slot": "Collective comms",
-    "status": "",
-    "summary": "AMD's NCCL-compatible collective library for ROCm GPUs.",
-    "trending": false,
-    "url": "https://github.com/ROCm/rccl"
-  },
-  {
-    "id": "redis-langcache",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "cache",
-    "license": "Proprietary, managed service",
-    "name": "Redis LangCache",
-    "org": "Redis",
-    "slot": "Semantic cache",
-    "status": "Managed service",
-    "summary": "Hosted semantic cache for LLM responses built on Redis vector search.",
-    "trending": false,
-    "url": "https://redis.io/langcache/",
-    "via": "Inference Atlas"
-  },
-  {
-    "id": "rocm",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "hardware",
-    "license": "Open source (mixed)",
-    "name": "ROCm",
-    "org": "AMD",
-    "slot": "Accelerator runtime",
-    "status": "",
-    "summary": "AMD's open GPU software stack, supported by vLLM and llm-d.",
-    "trending": false,
-    "url": "https://github.com/ROCm/ROCm"
-  },
-  {
-    "id": "routellm",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "gateway",
-    "license": "Apache-2.0",
-    "name": "RouteLLM",
-    "org": "LMSYS",
-    "slot": "Model router",
-    "status": "",
-    "summary": "Framework for training and serving routers that send easy queries to cheaper models.",
-    "trending": false,
-    "url": "https://github.com/lm-sys/RouteLLM",
-    "via": "Inference Atlas"
-  },
-  {
-    "id": "runai-model-streamer",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "storage",
-    "license": "Apache-2.0",
-    "name": "Run:ai Model Streamer",
-    "org": "NVIDIA Run:ai",
-    "slot": "Model loading",
-    "status": "",
-    "summary": "Streams model weights from object storage straight into GPU memory to cut cold-start time. Integrated in vLLM.",
-    "trending": false,
-    "url": "https://github.com/run-ai/runai-model-streamer"
-  },
-  {
-    "id": "sandbox-kit-spec",
-    "added": "2026-10-03",
-    "checked": "researched",
-    "layer": "packaging",
-    "license": "Apache-2.0",
-    "name": "Sandbox Kit Spec",
-    "org": "Docker",
-    "slot": "",
-    "status": "Proposed to CNCF, Sep 2026",
-    "summary": "Open spec for packaging an agent, its tools and its typed permissions as one standard OCI image. Experimental, with Docker taking it to the CNCF.",
-    "trending": true,
-    "url": "https://github.com/docker/sandbox-kit-spec"
-  },
-  {
-    "id": "sentencepiece",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "input",
-    "license": "Apache-2.0",
-    "name": "SentencePiece",
-    "org": "Google",
-    "slot": "Tokenizer",
-    "status": "",
-    "summary": "Language-independent subword tokenizer used by many open model families.",
-    "trending": false,
-    "url": "https://github.com/google/sentencepiece",
-    "via": "Inference Atlas"
-  },
-  {
-    "id": "sglang",
-    "added": "2026-09-23",
-    "checked": "researched",
-    "layer": "engines",
-    "license": "Apache-2.0",
-    "name": "SGLang",
-    "org": "LMSYS and community",
-    "slot": "Inference engine",
-    "status": "v0.5.21 (Oct 2, 2026)",
-    "summary": "Engine built around RadixAttention prefix reuse, with strong structured-output and shared-prefix performance. v0.5.21 adds a Decisions API, a Rust prefix cache core and prefill/decode role switching without restarts.",
-    "trending": true,
-    "url": "https://github.com/sgl-project/sglang"
-  },
-  {
-    "id": "strands-decider-2b",
-    "added": "2026-10-03",
-    "checked": "researched",
-    "layer": "models",
-    "license": "Apache-2.0",
-    "name": "Strands Decider 2B",
-    "org": "AWS (Strands Labs)",
-    "slot": "Decision model",
-    "status": "Released Oct 1, 2026",
-    "summary": "Open decision model built on Qwen3.5-2B-Base with the text head replaced by a pointer head. It returns a choice, yes/no probability or score with a calibrated confidence, in about 115 ms on an RTX 3090.",
-    "trending": true,
-    "url": "https://github.com/strands-labs/strands-decider"
-  },
-  {
-    "id": "strands-harness",
-    "added": "2026-09-27",
-    "checked": "researched",
-    "layer": "agents",
-    "license": "Apache-2.0",
-    "name": "Strands Harness",
-    "org": "AWS (Strands Agents)",
-    "slot": "Agent framework",
-    "status": "Open-sourced Sep 21, 2026",
-    "summary": "Pre-built agent harness in Python and TypeScript that handles the loop, tools, context, memory and recovery. Works with Anthropic, OpenAI, Bedrock, Gemini, Ollama and LiteLLM.",
-    "trending": true,
-    "url": "https://github.com/strands-agents/harness-sdk"
-  },
-  {
-    "id": "supermemory",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "memory",
-    "license": "",
-    "name": "Supermemory",
-    "org": "Supermemory",
-    "slot": "Agent memory",
-    "status": "",
-    "summary": "Memory API and engine for storing and recalling user context across apps.",
-    "trending": false,
-    "url": "https://github.com/supermemoryai/supermemory"
-  },
-  {
-    "id": "modelopt",
+  "modelopt": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "runtime",
@@ -2521,8 +1830,833 @@
     "url": "https://github.com/NVIDIA/Model-Optimizer",
     "via": "Inference Atlas"
   },
-  {
-    "id": "tensorrt-llm",
+  "modelpack": {
+    "added": "2026-09-23",
+    "checked": "researched",
+    "layer": "packaging",
+    "license": "Apache-2.0",
+    "name": "ModelPack",
+    "org": "CNCF",
+    "slot": "OCI model packaging",
+    "status": "CNCF Sandbox",
+    "summary": "Open spec for packaging, distributing and running AI models as OCI artifacts in cloud-native environments.",
+    "trending": true,
+    "url": "https://github.com/modelpack/model-spec"
+  },
+  "mooncake": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "kv",
+    "license": "Apache-2.0",
+    "name": "Mooncake",
+    "org": "Moonshot AI and Tsinghua",
+    "slot": "KV cache store",
+    "status": "",
+    "summary": "KV-cache-centric disaggregated serving architecture with a transfer engine and a distributed cache store.",
+    "trending": false,
+    "url": "https://github.com/kvcache-ai/Mooncake"
+  },
+  "muse-spark-open": {
+    "added": "2026-11-23",
+    "checked": "background",
+    "layer": "models",
+    "license": "Muse Model License",
+    "name": "Muse Spark Open",
+    "org": "Meta",
+    "slot": "Open-weight frontier model",
+    "status": "Released Oct 15, 2026",
+    "summary": "816B total, 42B active multimodal MoE with a 1M-token context. Meta's first large open-weight release since Llama, under a license with limited commercial terms.",
+    "trending": true,
+    "url": "https://thenewstack.io/meta-muse-spark-open/",
+    "via": "The New Stack"
+  },
+  "nccl": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "hardware",
+    "license": "BSD-3-Clause",
+    "name": "NCCL",
+    "org": "NVIDIA",
+    "slot": "Collective comms",
+    "status": "",
+    "summary": "GPU collective communication library behind tensor-parallel and multi-node inference and training.",
+    "trending": false,
+    "url": "https://github.com/NVIDIA/nccl"
+  },
+  "nemo-guardrails": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "guardrails",
+    "license": "Apache-2.0",
+    "name": "NeMo Guardrails",
+    "org": "NVIDIA",
+    "slot": "Guardrail",
+    "status": "",
+    "summary": "Programmable rails that block topics, jailbreaks and unsafe output around an LLM app.",
+    "trending": false,
+    "url": "https://github.com/NVIDIA/NeMo-Guardrails"
+  },
+  "nemotron-3-5-lightning": {
+    "added": "2026-09-23",
+    "checked": "researched",
+    "layer": "models",
+    "license": "NVIDIA open model license",
+    "name": "Nemotron 3.5 Lightning",
+    "org": "NVIDIA",
+    "slot": "Compact / edge model",
+    "status": "Released Aug 11, 2026",
+    "summary": "30B mixture-of-experts open model tuned for fast, long-running agent workloads. Launched alongside NeMo Switchyard.",
+    "trending": true,
+    "url": "https://blogs.nvidia.com/blog/nemotron-lightning-switchyard-rtx-dgx/"
+  },
+  "nemotron-labs-sigma": {
+    "added": "2026-11-21",
+    "checked": "researched",
+    "layer": "models",
+    "license": "NVIDIA open model license",
+    "name": "Nemotron-Labs-Sigma",
+    "org": "NVIDIA",
+    "slot": "Diffusion language model",
+    "status": "Released Nov 20, 2026",
+    "summary": "Continuous diffusion language models at 3B and 8B that denoise token embeddings in blocks. Distilled and self-speculative variants decode several tokens per forward pass.",
+    "trending": true,
+    "url": "https://research.nvidia.com/labs/genair/sigma/"
+  },
+  "network-operator": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "hardware",
+    "license": "Apache-2.0",
+    "name": "NVIDIA Network Operator",
+    "org": "NVIDIA",
+    "slot": "",
+    "status": "",
+    "summary": "Kubernetes operator that sets up RDMA, SR-IOV and GPUDirect networking on GPU nodes.",
+    "trending": false,
+    "url": "https://github.com/Mellanox/network-operator"
+  },
+  "nixl": {
+    "added": "2026-09-23",
+    "checked": "researched",
+    "layer": "kv",
+    "license": "Apache-2.0",
+    "name": "NIXL",
+    "org": "NVIDIA",
+    "slot": "KV transfer",
+    "status": "",
+    "summary": "Transfer library for fast GPU-to-GPU and GPU-to-storage data movement. Ships KV cache between prefill and decode workers.",
+    "trending": true,
+    "url": "https://github.com/ai-dynamo/nixl"
+  },
+  "nodewright": {
+    "added": "2026-09-27",
+    "checked": "researched",
+    "layer": "hardware",
+    "license": "Apache-2.0",
+    "name": "NodeWright",
+    "org": "NVIDIA",
+    "slot": "",
+    "status": "Renamed from Skyhook Sep 23, 2026",
+    "summary": "Kubernetes operator that declaratively manages host OS settings, packages and kernel tuning across GPU node fleets without disrupting workloads. Formerly Skyhook.",
+    "trending": false,
+    "url": "https://github.com/NVIDIA/nodewright"
+  },
+  "nvidia-cmx": {
+    "added": "2026-09-24",
+    "checked": "background",
+    "layer": "kv",
+    "license": "Proprietary",
+    "name": "NVIDIA CMX (Inference Context Memory Storage)",
+    "org": "NVIDIA",
+    "slot": "KV offload tier",
+    "status": "Announced Jan 2026",
+    "summary": "An Ethernet-attached flash tier for KV cache, between GPU memory and bulk storage, built on BlueField-4. Storage vendors including VAST, WEKA, DDN and NetApp are shipping products for it.",
+    "trending": true,
+    "url": "https://nvidianews.nvidia.com/news/nvidia-bluefield-4-powers-new-class-of-ai-native-storage-infrastructure-for-the-next-frontier-of-ai"
+  },
+  "nvidia-kubernetes-engine": {
+    "added": "2026-11-23",
+    "checked": "researched",
+    "layer": "scheduling",
+    "license": "Open source (license not confirmed)",
+    "name": "NVIDIA Kubernetes Engine (NVKE)",
+    "org": "NVIDIA",
+    "slot": "",
+    "status": "Public preview Nov 10, 2026",
+    "summary": "Open building blocks for running managed Kubernetes on GPU infrastructure, with cluster lifecycle automation and signed, version-pinned images. Ships with NVIDIA Kubernetes Recipes (NVKR).",
+    "trending": true,
+    "url": "https://github.com/dsx-ai-factory/nvke"
+  },
+  "nvidia-nim": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "managed",
+    "license": "Proprietary, managed service",
+    "name": "NVIDIA NIM",
+    "org": "NVIDIA",
+    "slot": "Managed endpoint",
+    "status": "Commercial",
+    "summary": "Prebuilt inference containers with tuned engines per model, run on your own GPUs or through NVIDIA's API.",
+    "trending": false,
+    "url": "https://www.nvidia.com/en-us/ai/",
+    "via": "Inference Atlas"
+  },
+  "nvidia-openshell": {
+    "added": "2026-10-03",
+    "checked": "researched",
+    "layer": "agents",
+    "license": "Apache-2.0",
+    "name": "OpenShell",
+    "org": "NVIDIA, CNCF",
+    "slot": "Agent sandbox",
+    "status": "CNCF Sandbox",
+    "summary": "Runtime for fleets of autonomous agents with kernel-level sandboxing, declarative policies for files, network and credentials, and Kubernetes deployment. NVIDIA donated it to the CNCF on Nov 10, 2026, and it is moving to the ai-openshell GitHub org.",
+    "trending": true,
+    "url": "https://github.com/NVIDIA/OpenShell",
+    "via": "GitHub trending"
+  },
+  "nvidia-snapshot": {
+    "added": "2026-11-23",
+    "checked": "researched",
+    "layer": "storage",
+    "license": "Open source (license not confirmed)",
+    "name": "NVIDIA Snapshot",
+    "org": "NVIDIA",
+    "slot": "Model loading",
+    "status": "Announced Nov 10, 2026",
+    "summary": "Restores checkpointed inference replicas in seconds without model reload or warmup. Crusoe reported a GLM-5.3 replica ready in 31 seconds instead of about eight minutes.",
+    "trending": true,
+    "url": "https://github.com/ai-dynamo/snapshot"
+  },
+  "oci-generative-ai": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "managed",
+    "license": "Proprietary, managed service",
+    "name": "OCI Generative AI",
+    "org": "Oracle Cloud Infrastructure",
+    "slot": "Managed endpoint",
+    "status": "Managed service",
+    "summary": "OCI service with on-demand and dedicated AI clusters for hosted foundation models.",
+    "trending": false,
+    "url": "https://www.oracle.com/artificial-intelligence/generative-ai/generative-ai-service/",
+    "via": "Inference Atlas"
+  },
+  "ocm": {
+    "added": "2026-09-23",
+    "checked": "researched",
+    "layer": "scheduling",
+    "license": "Apache-2.0",
+    "name": "Open Cluster Management",
+    "org": "CNCF",
+    "slot": "Multi-cluster",
+    "status": "CNCF Incubating",
+    "summary": "Hub-and-spoke management and placement across a fleet of clusters. Moved to CNCF Incubating in Nov 2026.",
+    "trending": false,
+    "url": "https://github.com/open-cluster-management-io/ocm"
+  },
+  "ollama": {
+    "added": "2026-09-23",
+    "checked": "researched",
+    "layer": "runtime",
+    "license": "MIT",
+    "name": "Ollama",
+    "org": "Ollama",
+    "slot": "Local runtime",
+    "status": "v0.40.0",
+    "summary": "One-command local model runner with a simple API and model library. Runs supported models on MLX by default on Apple Silicon and serves decision models such as Clef.",
+    "trending": true,
+    "url": "https://github.com/ollama/ollama",
+    "via": "Inference Atlas"
+  },
+  "onnxruntime-genai": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "runtime",
+    "license": "MIT",
+    "name": "ONNX Runtime GenAI",
+    "org": "Microsoft",
+    "slot": "Local runtime",
+    "status": "",
+    "summary": "Generation loop on top of ONNX Runtime for running LLMs on CPUs, GPUs and NPUs.",
+    "trending": false,
+    "url": "https://github.com/microsoft/onnxruntime-genai",
+    "via": "Inference Atlas"
+  },
+  "openai-evals": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "eval",
+    "license": "MIT",
+    "name": "OpenAI Evals",
+    "org": "OpenAI",
+    "slot": "Model benchmark",
+    "status": "",
+    "summary": "Framework and registry of evals for testing model behavior.",
+    "trending": false,
+    "url": "https://github.com/openai/evals"
+  },
+  "opencost": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "observability",
+    "license": "Apache-2.0",
+    "name": "OpenCost",
+    "org": "CNCF",
+    "slot": "Cost",
+    "status": "CNCF Incubating",
+    "summary": "Allocates Kubernetes and GPU costs to namespaces, teams and workloads.",
+    "trending": false,
+    "url": "https://github.com/opencost/opencost"
+  },
+  "openlit": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "observability",
+    "license": "Apache-2.0",
+    "name": "OpenLIT",
+    "org": "OpenLIT",
+    "slot": "LLM observability",
+    "status": "",
+    "summary": "OpenTelemetry-native tracing and metrics for LLM apps and GPUs.",
+    "trending": false,
+    "url": "https://github.com/openlit/openlit",
+    "via": "Inference Atlas"
+  },
+  "openrl": {
+    "added": "2026-11-23",
+    "checked": "background",
+    "layer": "finetune",
+    "license": "Open source (license not confirmed)",
+    "name": "OpenRL",
+    "org": "Google, CNCF",
+    "slot": "RL post-training",
+    "status": "CNCF Sandbox",
+    "summary": "Self-hosted, Kubernetes-native post-training service. Researchers write Python against four primitives and OpenRL maps the work onto cluster scheduling.",
+    "trending": true,
+    "url": "https://openrl.dev",
+    "via": "KubeCon NA 2026"
+  },
+  "openrlhf": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "finetune",
+    "license": "Apache-2.0",
+    "name": "OpenRLHF",
+    "org": "OpenRLHF",
+    "slot": "RL post-training",
+    "status": "",
+    "summary": "Ray and vLLM based framework for RLHF and reasoning-style RL at scale.",
+    "trending": false,
+    "url": "https://github.com/OpenRLHF/OpenRLHF"
+  },
+  "openrouter": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "gateway",
+    "license": "Proprietary, managed service",
+    "name": "OpenRouter",
+    "org": "OpenRouter",
+    "slot": "Model router",
+    "status": "Managed service",
+    "summary": "Hosted API that exposes hundreds of models from many providers behind one endpoint and bill.",
+    "trending": false,
+    "url": "https://openrouter.ai/",
+    "via": "Inference Atlas"
+  },
+  "opentelemetry": {
+    "added": "2026-09-23",
+    "checked": "researched",
+    "layer": "observability",
+    "license": "Apache-2.0",
+    "name": "OpenTelemetry",
+    "org": "CNCF",
+    "slot": "",
+    "status": "CNCF Graduated",
+    "summary": "Vendor-neutral traces, metrics and logs, with GenAI conventions that cover LLM calls. Graduated in the CNCF in May 2026.",
+    "trending": false,
+    "url": "https://github.com/open-telemetry"
+  },
+  "openvino-genai": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "runtime",
+    "license": "Apache-2.0",
+    "name": "OpenVINO GenAI",
+    "org": "Intel",
+    "slot": "Local runtime",
+    "status": "",
+    "summary": "Runs generative models on Intel CPUs, GPUs and NPUs through OpenVINO.",
+    "trending": false,
+    "url": "https://github.com/openvinotoolkit/openvino.genai",
+    "via": "Inference Atlas"
+  },
+  "openxla": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "hardware",
+    "license": "Apache-2.0",
+    "name": "OpenXLA",
+    "org": "OpenXLA community",
+    "slot": "Accelerator runtime",
+    "status": "",
+    "summary": "Compiler stack behind TPUs and other accelerators, used by JAX and PyTorch/XLA.",
+    "trending": false,
+    "url": "https://github.com/openxla/xla"
+  },
+  "optimum": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "runtime",
+    "license": "Apache-2.0",
+    "name": "Hugging Face Optimum",
+    "org": "Hugging Face",
+    "slot": "Quantization & optimization",
+    "status": "",
+    "summary": "Exports and optimizes Transformers models for ONNX Runtime, OpenVINO and other hardware backends.",
+    "trending": false,
+    "url": "https://github.com/huggingface/optimum",
+    "via": "Inference Atlas"
+  },
+  "outlines": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "input",
+    "license": "Apache-2.0",
+    "name": "Outlines",
+    "org": ".txt (dottxt)",
+    "slot": "Structured output",
+    "status": "",
+    "summary": "Constrains generation to a regex, JSON schema or grammar so the output always parses.",
+    "trending": false,
+    "url": "https://github.com/dottxt-ai/outlines",
+    "via": "Inference Atlas"
+  },
+  "paddleocr": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "ingestion",
+    "license": "Apache-2.0",
+    "name": "PaddleOCR",
+    "org": "Baidu PaddlePaddle",
+    "slot": "Document parser",
+    "status": "",
+    "summary": "OCR and document-structure toolkit covering many languages.",
+    "trending": false,
+    "url": "https://github.com/PaddlePaddle/PaddleOCR"
+  },
+  "pagedattention": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "kv",
+    "license": "Apache-2.0",
+    "name": "PagedAttention",
+    "org": "vLLM project",
+    "slot": "Engine KV primitive",
+    "status": "Part of vLLM",
+    "summary": "Stores KV cache in fixed-size blocks like virtual memory pages, so memory is not wasted and prefixes can be shared. Core of vLLM.",
+    "trending": false,
+    "url": "https://docs.vllm.ai/en/latest/design/paged_attention/",
+    "via": "Inference Atlas"
+  },
+  "personal-agent-protocol": {
+    "added": "2026-10-08",
+    "checked": "researched",
+    "layer": "agents",
+    "license": "Open spec (license not yet stated)",
+    "name": "Personal Agent Protocol",
+    "org": "Sierra and Meta",
+    "slot": "Agent protocol",
+    "status": "Announced Oct 6, 2026",
+    "summary": "Proposed open standard for how personal agents sign in to businesses over OAuth and what they may do there. A v0.1 spec and reference implementation are planned for later in October.",
+    "trending": true,
+    "url": "https://sierra.ai/blog/introducing-personal-agent-protocol"
+  },
+  "pgvector": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "rag",
+    "license": "PostgreSQL License",
+    "name": "pgvector",
+    "org": "pgvector community",
+    "slot": "Vector database",
+    "status": "",
+    "summary": "Postgres extension that adds vector columns and nearest-neighbor indexes.",
+    "trending": false,
+    "url": "https://github.com/pgvector/pgvector"
+  },
+  "portkey": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "gateway",
+    "license": "MIT (gateway)",
+    "name": "Portkey",
+    "org": "Portkey",
+    "slot": "LLM gateway",
+    "status": "",
+    "summary": "AI gateway with retries, fallbacks, caching and guardrails, offered open source and as a hosted service.",
+    "trending": false,
+    "url": "https://portkey.ai/",
+    "via": "Inference Atlas"
+  },
+  "prime-inference": {
+    "added": "2026-10-03",
+    "checked": "researched",
+    "layer": "managed",
+    "license": "Proprietary, managed service",
+    "name": "Prime Inference",
+    "org": "Prime Intellect",
+    "slot": "Managed endpoint",
+    "status": "Launched Oct 2, 2026",
+    "summary": "Serverless and reserved-capacity endpoints for open frontier models such as GLM-5.3 on Prime Intellect's own GPUs. Built on Dynamo, vLLM, Mooncake and FlashInfer, with an OpenAI-compatible API.",
+    "trending": true,
+    "url": "https://www.primeintellect.ai/blog/prime-inference"
+  },
+  "production-stack": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "orchestration",
+    "license": "Apache-2.0",
+    "name": "vLLM Production Stack",
+    "org": "vLLM project",
+    "slot": "Distributed serving",
+    "status": "",
+    "summary": "Reference Helm-based deployment of vLLM with a request router, KV-cache offload and monitoring.",
+    "trending": false,
+    "url": "https://github.com/vllm-project/production-stack"
+  },
+  "prometheus": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "observability",
+    "license": "Apache-2.0",
+    "name": "Prometheus",
+    "org": "CNCF",
+    "slot": "",
+    "status": "CNCF Graduated",
+    "summary": "Metrics system that most inference servers export to, Switchyard included.",
+    "trending": false,
+    "url": "https://github.com/prometheus/prometheus"
+  },
+  "promptfoo": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "eval",
+    "license": "MIT",
+    "name": "promptfoo",
+    "org": "Promptfoo",
+    "slot": "App eval",
+    "status": "",
+    "summary": "CLI for testing prompts and apps against assertions, and for red-teaming them.",
+    "trending": false,
+    "url": "https://github.com/promptfoo/promptfoo"
+  },
+  "qdrant": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "rag",
+    "license": "Apache-2.0",
+    "name": "Qdrant",
+    "org": "Qdrant",
+    "slot": "Vector database",
+    "status": "",
+    "summary": "Rust vector database with payload filtering and quantization.",
+    "trending": false,
+    "url": "https://github.com/qdrant/qdrant"
+  },
+  "qwen3-8": {
+    "added": "2026-09-23",
+    "checked": "researched",
+    "layer": "models",
+    "license": "Apache-2.0",
+    "name": "Qwen3.8",
+    "org": "Alibaba Qwen",
+    "slot": "Open-weight frontier model",
+    "status": "Released Aug 14, 2026",
+    "summary": "Open-weight family with a 27B dense multimodal model and a 2.4T mixture-of-experts model (95B active). 262K native context. Bonsai 2 27B is built on the 27B.",
+    "trending": true,
+    "url": "https://the-decoder.com/alibabas-qwen-team-releases-qwen-3-8-models-with-open-weights-under-the-apache-2-0-license/"
+  },
+  "qwen3-8-omni-flash": {
+    "added": "2026-09-27",
+    "checked": "researched",
+    "layer": "models",
+    "license": "Proprietary, managed service",
+    "name": "Qwen3.8-Omni-Flash",
+    "org": "Alibaba Qwen",
+    "slot": "Omni-modal model",
+    "status": "Released Sep 18, 2026",
+    "summary": "API-only omni-modal model that takes text, image, audio and video with 1M-token context and returns text. No open weights at launch.",
+    "trending": false,
+    "url": "https://qwen.ai/blog?id=qwen3.8-omni-flash"
+  },
+  "qwen4-max": {
+    "added": "2026-11-21",
+    "checked": "researched",
+    "layer": "models",
+    "license": "Proprietary, managed service",
+    "name": "Qwen4-Max",
+    "org": "Alibaba",
+    "slot": "Closed frontier model",
+    "status": "Released Nov 16, 2026",
+    "summary": "2.4T-parameter sparse MoE with 71B active and a 1M-token context, API-only on QwenCloud. Smaller Qwen4 models are promised as open weights.",
+    "trending": true,
+    "url": "https://www.alibabacloud.com/press-room/alibaba-unveils-qwen4-max"
+  },
+  "radixattention": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "kv",
+    "license": "Apache-2.0",
+    "name": "RadixAttention",
+    "org": "SGLang project",
+    "slot": "Engine KV primitive",
+    "status": "Part of SGLang",
+    "summary": "Keeps KV cache in a radix tree so any shared prompt prefix is reused automatically. Core of SGLang.",
+    "trending": false,
+    "url": "https://docs.sglang.io/",
+    "via": "Inference Atlas"
+  },
+  "ragas": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "eval",
+    "license": "Apache-2.0",
+    "name": "RAGAS",
+    "org": "Exploding Gradients",
+    "slot": "App eval",
+    "status": "",
+    "summary": "Metrics for RAG pipelines such as faithfulness, context precision and answer relevance.",
+    "trending": false,
+    "url": "https://github.com/explodinggradients/ragas"
+  },
+  "ray-serve": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "orchestration",
+    "license": "Apache-2.0",
+    "name": "Ray Serve",
+    "org": "Anyscale, PyTorch Foundation",
+    "slot": "Model serving platform",
+    "status": "PyTorch Foundation",
+    "summary": "Python-first serving library on Ray with autoscaling and model composition, and a vLLM integration.",
+    "trending": false,
+    "url": "https://github.com/ray-project/ray"
+  },
+  "rccl": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "hardware",
+    "license": "BSD-3-Clause",
+    "name": "RCCL",
+    "org": "AMD",
+    "slot": "Collective comms",
+    "status": "",
+    "summary": "AMD's NCCL-compatible collective library for ROCm GPUs.",
+    "trending": false,
+    "url": "https://github.com/ROCm/rccl"
+  },
+  "recursive-flint": {
+    "added": "2026-11-23",
+    "checked": "background",
+    "layer": "models",
+    "license": "Apache-2.0",
+    "name": "Flint",
+    "org": "Recursive",
+    "slot": "Compact / edge model",
+    "status": "Released Oct 21, 2026",
+    "summary": "Sparse MoE with 39.8B total and about 2.5B active parameters and a 262K context.",
+    "trending": false,
+    "url": "https://recursive.com/updates/introducing-recursive-flint",
+    "via": "Digital Applied"
+  },
+  "redis-langcache": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "cache",
+    "license": "Proprietary, managed service",
+    "name": "Redis LangCache",
+    "org": "Redis",
+    "slot": "Semantic cache",
+    "status": "Managed service",
+    "summary": "Hosted semantic cache for LLM responses built on Redis vector search.",
+    "trending": false,
+    "url": "https://redis.io/langcache/",
+    "via": "Inference Atlas"
+  },
+  "reflection-beam": {
+    "added": "2026-10-08",
+    "checked": "background",
+    "layer": "models",
+    "license": "Apache-2.0",
+    "name": "Beam",
+    "org": "Reflection AI",
+    "slot": "Open-weight frontier model",
+    "status": "Weights released Oct 16, 2026",
+    "summary": "Text-only sparse MoE with 501B total and about 23B active parameters, aimed at coding and agent work with 1M-token context. Weights and a speculative decoding drafter shipped Oct 16.",
+    "trending": true,
+    "url": "https://reflection.ai/blog/introducing-beam"
+  },
+  "rocm": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "hardware",
+    "license": "Open source (mixed)",
+    "name": "ROCm",
+    "org": "AMD",
+    "slot": "Accelerator runtime",
+    "status": "",
+    "summary": "AMD's open GPU software stack, supported by vLLM and llm-d.",
+    "trending": false,
+    "url": "https://github.com/ROCm/ROCm"
+  },
+  "routellm": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "gateway",
+    "license": "Apache-2.0",
+    "name": "RouteLLM",
+    "org": "LMSYS",
+    "slot": "Model router",
+    "status": "",
+    "summary": "Framework for training and serving routers that send easy queries to cheaper models.",
+    "trending": false,
+    "url": "https://github.com/lm-sys/RouteLLM",
+    "via": "Inference Atlas"
+  },
+  "runai-model-streamer": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "storage",
+    "license": "Apache-2.0",
+    "name": "Run:ai Model Streamer",
+    "org": "NVIDIA Run:ai",
+    "slot": "Model loading",
+    "status": "",
+    "summary": "Streams model weights from object storage straight into GPU memory to cut cold-start time. Integrated in vLLM.",
+    "trending": false,
+    "url": "https://github.com/run-ai/runai-model-streamer"
+  },
+  "sandbox-kit-spec": {
+    "added": "2026-10-03",
+    "checked": "researched",
+    "layer": "packaging",
+    "license": "Apache-2.0",
+    "name": "Sandbox Kit Spec",
+    "org": "Docker",
+    "slot": "",
+    "status": "Proposed to CNCF, Sep 2026",
+    "summary": "Open spec for packaging an agent, its tools and its typed permissions as one standard OCI image. Experimental, with Docker taking it to the CNCF.",
+    "trending": true,
+    "url": "https://github.com/docker/sandbox-kit-spec"
+  },
+  "semantic-router": {
+    "added": "2026-09-23",
+    "checked": "researched",
+    "layer": "gateway",
+    "license": "Apache-2.0",
+    "name": "vLLM Semantic Router",
+    "org": "vLLM project",
+    "slot": "Model router",
+    "status": "v0.3.0",
+    "summary": "Chooses a model for each request from what the prompt asks, so easy queries go to cheaper models.",
+    "trending": true,
+    "url": "https://github.com/vllm-project/semantic-router"
+  },
+  "sentencepiece": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "input",
+    "license": "Apache-2.0",
+    "name": "SentencePiece",
+    "org": "Google",
+    "slot": "Tokenizer",
+    "status": "",
+    "summary": "Language-independent subword tokenizer used by many open model families.",
+    "trending": false,
+    "url": "https://github.com/google/sentencepiece",
+    "via": "Inference Atlas"
+  },
+  "sglang": {
+    "added": "2026-09-23",
+    "checked": "researched",
+    "layer": "engines",
+    "license": "Apache-2.0",
+    "name": "SGLang",
+    "org": "LMSYS and community",
+    "slot": "Inference engine",
+    "status": "v0.5.23 (Nov 2026)",
+    "summary": "Engine built around RadixAttention prefix reuse, with strong structured-output and shared-prefix performance. v0.5.23 adds opt-in megakernel decode plugins, Paged Experts for MoE models larger than GPU memory, and TPU7x support.",
+    "trending": true,
+    "url": "https://github.com/sgl-project/sglang"
+  },
+  "strands-decider-2b": {
+    "added": "2026-10-03",
+    "checked": "researched",
+    "layer": "models",
+    "license": "Apache-2.0",
+    "name": "Strands Decider 2B",
+    "org": "AWS (Strands Labs)",
+    "slot": "Decision model",
+    "status": "Released Oct 1, 2026",
+    "summary": "Open decision model built on Qwen3.5-2B-Base with the text head replaced by a pointer head. It returns a choice, yes/no probability or score with a calibrated confidence, in about 115 ms on an RTX 3090.",
+    "trending": true,
+    "url": "https://github.com/strands-labs/strands-decider"
+  },
+  "strands-harness": {
+    "added": "2026-09-27",
+    "checked": "researched",
+    "layer": "agents",
+    "license": "Apache-2.0",
+    "name": "Strands Harness",
+    "org": "AWS (Strands Agents)",
+    "slot": "Agent framework",
+    "status": "Open-sourced Sep 21, 2026",
+    "summary": "Pre-built agent harness in Python and TypeScript that handles the loop, tools, context, memory and recovery. Works with Anthropic, OpenAI, Bedrock, Gemini, Ollama and LiteLLM.",
+    "trending": true,
+    "url": "https://github.com/strands-agents/harness-sdk"
+  },
+  "supermemory": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "memory",
+    "license": "CC BY-NC-SA 4.0 (per README)",
+    "name": "Supermemory",
+    "org": "Supermemory",
+    "slot": "Agent memory",
+    "status": "",
+    "summary": "Memory API and engine for storing and recalling user context across apps.",
+    "trending": false,
+    "url": "https://github.com/supermemoryai/supermemory"
+  },
+  "supermicro-kv-cache": {
+    "added": "2026-11-21",
+    "checked": "background",
+    "layer": "kv",
+    "license": "Proprietary",
+    "name": "Supermicro KV Cache Solution",
+    "org": "Supermicro, IBM, NVIDIA",
+    "slot": "KV offload tier",
+    "status": "Commercial",
+    "summary": "Shared-storage KV cache tier built on Supermicro all-flash servers, IBM Storage Scale and NVIDIA Dynamo. Vendor tests claim up to 56x faster time to first token at 130K-token prompts.",
+    "trending": true,
+    "url": "https://www.supermicro.com/en/pressreleases/supermicro-launches-kv-cache-solution-ibm-and-nvidia",
+    "via": "Futurum"
+  },
+  "switchyard": {
+    "added": "2026-09-23",
+    "checked": "researched",
+    "layer": "gateway",
+    "license": "Apache-2.0",
+    "name": "NeMo Switchyard",
+    "org": "NVIDIA",
+    "slot": "LLM gateway",
+    "status": "Pre-alpha",
+    "summary": "Rust proxy and library that routes LLM traffic across models and providers and translates between OpenAI Chat, OpenAI Responses and Anthropic Messages. Routing modes include random, LLM classifier, stage router and escalation.",
+    "trending": true,
+    "url": "https://github.com/NVIDIA-NeMo/Switchyard"
+  },
+  "tensorrt-llm": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "engines",
@@ -2535,23 +2669,21 @@
     "trending": false,
     "url": "https://github.com/NVIDIA/TensorRT-LLM"
   },
-  {
-    "id": "trtllm-kv-cache",
+  "tgi": {
     "added": "2026-09-23",
     "checked": "background",
-    "layer": "kv",
+    "layer": "engines",
     "license": "Apache-2.0",
-    "name": "TensorRT-LLM KV cache",
-    "org": "NVIDIA",
-    "slot": "Engine KV primitive",
-    "status": "Part of TensorRT-LLM",
-    "summary": "Paged KV cache with block reuse across requests inside TensorRT-LLM.",
+    "name": "Hugging Face TGI",
+    "org": "Hugging Face",
+    "slot": "Inference engine",
+    "status": "",
+    "summary": "Text Generation Inference, Hugging Face's serving engine with continuous batching and tensor parallelism.",
     "trending": false,
-    "url": "https://nvidia.github.io/TensorRT-LLM/advanced/kv-cache-reuse.html",
+    "url": "https://github.com/huggingface/text-generation-inference",
     "via": "Inference Atlas"
   },
-  {
-    "id": "tiktoken",
+  "tiktoken": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "input",
@@ -2565,8 +2697,7 @@
     "url": "https://github.com/openai/tiktoken",
     "via": "Inference Atlas"
   },
-  {
-    "id": "tokenmonster",
+  "tokenmonster": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "input",
@@ -2580,8 +2711,7 @@
     "url": "https://github.com/alasdairforsythe/tokenmonster",
     "via": "Inference Atlas"
   },
-  {
-    "id": "torchtune",
+  "torchtune": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "finetune",
@@ -2594,8 +2724,21 @@
     "trending": false,
     "url": "https://github.com/pytorch/torchtune"
   },
-  {
-    "id": "trl",
+  "triton": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "engines",
+    "license": "BSD-3-Clause",
+    "name": "NVIDIA Triton",
+    "org": "NVIDIA",
+    "slot": "Inference engine",
+    "status": "",
+    "summary": "General inference server that hosts models from many frameworks, with TensorRT-LLM and vLLM backends for LLMs.",
+    "trending": false,
+    "url": "https://github.com/triton-inference-server/server",
+    "via": "Inference Atlas"
+  },
+  "trl": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "finetune",
@@ -2608,8 +2751,21 @@
     "trending": false,
     "url": "https://github.com/huggingface/trl"
   },
-  {
-    "id": "ucx",
+  "trtllm-kv-cache": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "kv",
+    "license": "Apache-2.0",
+    "name": "TensorRT-LLM KV cache",
+    "org": "NVIDIA",
+    "slot": "Engine KV primitive",
+    "status": "Part of TensorRT-LLM",
+    "summary": "Paged KV cache with block reuse across requests inside TensorRT-LLM.",
+    "trending": false,
+    "url": "https://nvidia.github.io/TensorRT-LLM/advanced/kv-cache-reuse.html",
+    "via": "Inference Atlas"
+  },
+  "ucx": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "hardware",
@@ -2622,8 +2778,7 @@
     "trending": false,
     "url": "https://github.com/openucx/ucx"
   },
-  {
-    "id": "unsloth",
+  "unsloth": {
     "added": "2026-09-23",
     "checked": "researched",
     "layer": "finetune",
@@ -2636,8 +2791,7 @@
     "trending": true,
     "url": "https://github.com/unslothai/unsloth"
   },
-  {
-    "id": "unstructured",
+  "unstructured": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "ingestion",
@@ -2650,8 +2804,7 @@
     "trending": false,
     "url": "https://github.com/Unstructured-IO/unstructured"
   },
-  {
-    "id": "vast",
+  "vast": {
     "added": "2026-09-24",
     "checked": "background",
     "layer": "storage",
@@ -2664,8 +2817,7 @@
     "trending": true,
     "url": "https://www.vastdata.com/"
   },
-  {
-    "id": "verl",
+  "verl": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "finetune",
@@ -2678,8 +2830,7 @@
     "trending": true,
     "url": "https://github.com/volcengine/verl"
   },
-  {
-    "id": "vespa",
+  "vespa": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "rag",
@@ -2692,8 +2843,7 @@
     "trending": false,
     "url": "https://github.com/vespa-engine/vespa"
   },
-  {
-    "id": "vllm",
+  "vllm": {
     "added": "2026-09-23",
     "checked": "researched",
     "layer": "engines",
@@ -2702,12 +2852,11 @@
     "org": "vLLM community, PyTorch Foundation",
     "slot": "Inference engine",
     "status": "PyTorch Foundation",
-    "summary": "PagedAttention and continuous batching engine. The throughput-oriented default for mainstream NVIDIA deployments, with broad quantization support. v0.31.0 (Oct 5, 2026) adds vllm preload for fast restarts and speculative decoding on Model Runner V2.",
+    "summary": "PagedAttention and continuous batching engine. The throughput-oriented default for mainstream NVIDIA deployments, with broad quantization support. v0.34.0 (Nov 2026) sizes the KV cache from measured memory by default and removes Model Runner V1.",
     "trending": true,
     "url": "https://github.com/vllm-project/vllm"
   },
-  {
-    "id": "vllm-kv-offloading",
+  "vllm-kv-offloading": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "kv",
@@ -2721,36 +2870,7 @@
     "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage/",
     "via": "Inference Atlas"
   },
-  {
-    "id": "production-stack",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "orchestration",
-    "license": "Apache-2.0",
-    "name": "vLLM Production Stack",
-    "org": "vLLM project",
-    "slot": "Distributed serving",
-    "status": "",
-    "summary": "Reference Helm-based deployment of vLLM with a request router, KV-cache offload and monitoring.",
-    "trending": false,
-    "url": "https://github.com/vllm-project/production-stack"
-  },
-  {
-    "id": "semantic-router",
-    "added": "2026-09-23",
-    "checked": "researched",
-    "layer": "gateway",
-    "license": "Apache-2.0",
-    "name": "vLLM Semantic Router",
-    "org": "vLLM project",
-    "slot": "Model router",
-    "status": "v0.3.0",
-    "summary": "Chooses a model for each request from what the prompt asks, so easy queries go to cheaper models.",
-    "trending": true,
-    "url": "https://github.com/vllm-project/semantic-router"
-  },
-  {
-    "id": "vllm-metal",
+  "vllm-metal": {
     "added": "2026-09-27",
     "checked": "researched",
     "layer": "runtime",
@@ -2763,8 +2883,7 @@
     "trending": true,
     "url": "https://github.com/vllm-project/vllm-metal"
   },
-  {
-    "id": "volcano",
+  "volcano": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "scheduling",
@@ -2777,37 +2896,7 @@
     "trending": false,
     "url": "https://github.com/volcano-sh/volcano"
   },
-  {
-    "id": "weaviate",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "rag",
-    "license": "BSD-3-Clause",
-    "name": "Weaviate",
-    "org": "Weaviate",
-    "slot": "Vector database",
-    "status": "",
-    "summary": "Vector database with built-in hybrid search and embedding integrations.",
-    "trending": false,
-    "url": "https://github.com/weaviate/weaviate"
-  },
-  {
-    "id": "webllm",
-    "added": "2026-09-23",
-    "checked": "background",
-    "layer": "runtime",
-    "license": "Apache-2.0",
-    "name": "WebLLM",
-    "org": "MLC AI",
-    "slot": "Local runtime",
-    "status": "",
-    "summary": "Runs LLMs inside the browser on WebGPU, with no server.",
-    "trending": false,
-    "url": "https://github.com/mlc-ai/web-llm",
-    "via": "Inference Atlas"
-  },
-  {
-    "id": "wandb-weave",
+  "wandb-weave": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "observability",
@@ -2821,8 +2910,34 @@
     "url": "https://wandb.ai/site/weave",
     "via": "Inference Atlas"
   },
-  {
-    "id": "weka",
+  "weaviate": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "rag",
+    "license": "BSD-3-Clause",
+    "name": "Weaviate",
+    "org": "Weaviate",
+    "slot": "Vector database",
+    "status": "",
+    "summary": "Vector database with built-in hybrid search and embedding integrations.",
+    "trending": false,
+    "url": "https://github.com/weaviate/weaviate"
+  },
+  "webllm": {
+    "added": "2026-09-23",
+    "checked": "background",
+    "layer": "runtime",
+    "license": "Apache-2.0",
+    "name": "WebLLM",
+    "org": "MLC AI",
+    "slot": "Local runtime",
+    "status": "",
+    "summary": "Runs LLMs inside the browser on WebGPU, with no server.",
+    "trending": false,
+    "url": "https://github.com/mlc-ai/web-llm",
+    "via": "Inference Atlas"
+  },
+  "weka": {
     "added": "2026-09-24",
     "checked": "background",
     "layer": "storage",
@@ -2835,8 +2950,7 @@
     "trending": true,
     "url": "https://www.weka.io/"
   },
-  {
-    "id": "xgrammar",
+  "xgrammar": {
     "added": "2026-09-23",
     "checked": "background",
     "layer": "input",
@@ -2850,4 +2964,4 @@
     "url": "https://github.com/mlc-ai/xgrammar",
     "via": "Inference Atlas"
   }
-]
+}

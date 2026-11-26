@@ -1,133 +1,181 @@
-[
-  {
-    "id": "2026-10",
+{
+  "2026-01": {
     "events": [
       {
-        "date": "2026-10-07",
+        "date": "2026-01-06",
         "kind": "Launch",
-        "layer": "models",
-        "note": "Small model at $0.10 input and $0.50 output per million tokens, about 75% below Haiku 4.5.",
+        "layer": "kv",
+        "note": "BlueField-4 based flash tier for KV cache, with storage vendors signing on.",
         "open": false,
-        "project": "claude-haiku-5-5",
-        "title": "Claude Haiku 5.5",
-        "url": "https://www.anthropic.com/claude-haiku-5-5"
-      },
-      {
-        "date": "2026-10-07",
-        "kind": "Milestone",
-        "layer": "engines",
-        "note": "About 5x agentic throughput since day 0 from caching, CUDA graph and kernel work.",
-        "open": true,
-        "project": "vllm",
-        "title": "vLLM speeds up DeepSeek-V4.1-Flash",
-        "url": "https://vllm.ai/blog/2026-10-07-deepseek-v41-flash"
-      },
-      {
-        "date": "2026-10-06",
-        "kind": "Preview",
-        "layer": "models",
-        "note": "1T total, 49B active multimodal MoE. Preview API now, weights due end of October.",
-        "open": true,
-        "project": "mistral-large-4",
-        "title": "Mistral Large 4 preview",
-        "url": "https://mistral.ai/news/mistral-large-4/"
-      },
-      {
-        "date": "2026-10-06",
-        "kind": "Launch",
-        "layer": "agents",
-        "note": "Sierra and Meta proposed an OAuth-based standard for personal agents. Spec v0.1 due this month.",
-        "open": true,
-        "project": "personal-agent-protocol",
-        "title": "Personal Agent Protocol",
-        "url": "https://sierra.ai/blog/introducing-personal-agent-protocol"
-      },
-      {
-        "date": "2026-10-06",
-        "kind": "Release",
-        "layer": "storage",
-        "note": "Adds a semantic layer, knowledge graph and GPU data processing engine, shipping from December.",
-        "open": false,
-        "project": "dell-ai-data-platform",
-        "title": "Dell AI Data Platform update",
-        "url": "https://www.blocksandfiles.com/ai-ml/2026/10/06/dell-upgrades-ai-data-platform-to-serve-better-data-faster-to-gpu-ai-compute/5301384"
-      },
-      {
-        "date": "2026-10-05",
-        "kind": "Preview",
-        "layer": "models",
-        "note": "501B total, 23B active MoE. Apache-2.0 weights promised later in October.",
-        "open": true,
-        "project": "reflection-beam",
-        "title": "Reflection Beam",
-        "url": "https://reflection.ai/blog/introducing-beam"
-      },
-      {
-        "date": "2026-10-05",
-        "kind": "Release",
-        "layer": "engines",
-        "note": "Adds vllm preload for fast restarts and draft-model speculative decoding on Model Runner V2.",
-        "open": true,
-        "project": "vllm",
-        "title": "vLLM v0.31.0",
-        "url": "https://github.com/vllm-project/vllm/releases"
-      },
-      {
-        "date": "2026-10-02",
-        "kind": "Release",
-        "layer": "engines",
-        "note": "Adds a Decisions API, Rust prefix cache core and new model support.",
-        "open": true,
-        "project": "sglang",
-        "title": "SGLang v0.5.21",
-        "url": "https://github.com/sgl-project/sglang/releases"
-      },
-      {
-        "date": "2026-10-02",
-        "kind": "Launch",
-        "layer": "managed",
-        "note": "Serverless and reserved endpoints for open frontier models on Prime Intellect GPUs.",
-        "open": false,
-        "project": "prime-inference",
-        "title": "Prime Inference",
-        "url": "https://www.primeintellect.ai/blog/prime-inference"
-      },
-      {
-        "date": "2026-10-01",
-        "kind": "Launch",
-        "layer": "models",
-        "note": "Apache-2.0 decision models on Workers AI and Hugging Face.",
-        "open": true,
-        "project": "cloudflare-clef",
-        "title": "Cloudflare Clef and Clef-flash",
-        "url": "https://blog.cloudflare.com/clef-decision-models/"
-      },
-      {
-        "date": "2026-10-01",
-        "kind": "Launch",
-        "layer": "models",
-        "note": "Apache-2.0 decision model that scores options in one forward pass, about 115 ms on an RTX 3090.",
-        "open": true,
-        "project": "strands-decider-2b",
-        "title": "AWS Strands Decider 2B",
-        "url": "https://strandsagents.com/blog/introducing-strands-decider/"
-      },
-      {
-        "date": "2026-10",
-        "kind": "Trending",
-        "layer": "models",
-        "note": "SGLang, Ollama and Workers AI added support for classifier-style decision models.",
-        "open": true,
-        "project": "",
-        "title": "Decision models reach serving stacks",
-        "url": "https://github.com/sgl-project/sglang/releases"
+        "project": "nvidia-cmx",
+        "title": "NVIDIA inference context memory storage",
+        "url": "https://blocksandfiles.com/2026/01/06/nvidia-standardizes-gpu-cluster-kv-cache-offload-to-nvme-ssds/"
       }
     ],
-    "label": "October 2026",
-    "summary": "Small and decision-style models drew the most activity, while Mistral and Reflection previewed large open-weight MoE models with weights due later in the month."
+    "label": "January 2026",
+    "summary": "KV cache moved out to flash: NVIDIA defined a storage tier just for inference context."
   },
-  {
-    "id": "2026-09",
+  "2026-03": {
+    "events": [
+      {
+        "date": "2026-03-24",
+        "kind": "Milestone",
+        "layer": "orchestration",
+        "note": "Accepted as a CNCF Sandbox project.",
+        "open": true,
+        "project": "llm-d",
+        "title": "llm-d joins CNCF",
+        "url": "https://www.cncf.io/blog/2026/03/24/welcome-llm-d-to-the-cncf-evolving-kubernetes-into-sota-ai-infrastructure/"
+      },
+      {
+        "date": "2026-03-20",
+        "kind": "Milestone",
+        "layer": "agents",
+        "note": "Kubernetes publishes guidance for running agents in isolated sandboxes.",
+        "open": true,
+        "project": "agent-sandbox",
+        "title": "Agent Sandbox on the Kubernetes blog",
+        "url": "https://kubernetes.io/blog/2026/03/20/running-agents-on-kubernetes-with-agent-sandbox"
+      },
+      {
+        "date": "2026-03-16",
+        "kind": "Release",
+        "layer": "orchestration",
+        "note": "Production release with KVBM, NIXL and Grove, adopted by AWS, Azure, Google Cloud and OCI.",
+        "open": true,
+        "project": "dynamo",
+        "title": "NVIDIA Dynamo 1.0",
+        "url": "https://nvidianews.nvidia.com/news/dynamo-1-0"
+      },
+      {
+        "date": "2026-03",
+        "kind": "Launch",
+        "layer": "models",
+        "note": "119B MoE with 6.5B active parameters, Apache-2.0.",
+        "open": true,
+        "project": "mistral-small-4",
+        "title": "Mistral Small 4",
+        "url": "https://www.thundercompute.com/blog/best-open-source-llms"
+      }
+    ],
+    "label": "March 2026",
+    "summary": "Disaggregated serving went mainstream: Dynamo reached 1.0 and llm-d joined the CNCF."
+  },
+  "2026-04": {
+    "events": [
+      {
+        "date": "2026-04",
+        "kind": "Launch",
+        "layer": "models",
+        "note": "1M-token context MoE models under MIT.",
+        "open": true,
+        "project": "deepseek-v4",
+        "title": "DeepSeek V4 Pro and Flash",
+        "url": "https://www.thundercompute.com/blog/best-open-source-llms"
+      },
+      {
+        "date": "2026-04-25",
+        "kind": "Milestone",
+        "layer": "storage",
+        "note": "The open-source repo became read-only, pushing self-hosters toward AIStore, Garage and Ceph.",
+        "open": true,
+        "project": "minio",
+        "title": "MinIO community edition archived",
+        "url": "https://stormdevelopments.ca/blog/minio-s-community-edition-is-archived-what-still-runs-in-2026/"
+      }
+    ],
+    "label": "April 2026",
+    "summary": ""
+  },
+  "2026-06": {
+    "events": [
+      {
+        "date": "2026-06",
+        "kind": "Launch",
+        "layer": "models",
+        "note": "744B MoE from Z.ai focused on long-horizon coding.",
+        "open": true,
+        "project": "glm-5-2",
+        "title": "GLM-5.2",
+        "url": "https://www.thundercompute.com/blog/best-open-source-llms"
+      }
+    ],
+    "label": "June 2026",
+    "summary": ""
+  },
+  "2026-07": {
+    "events": [
+      {
+        "date": "2026-07",
+        "kind": "Launch",
+        "layer": "models",
+        "note": "2.8T MoE, the largest open-weight model to date.",
+        "open": true,
+        "project": "kimi-k3",
+        "title": "Kimi K3",
+        "url": "https://www.marktechpost.com/2026/07/19/alibaba-previews-qwen3-8-max-a-2-4-trillion-parameter-multimodal-model-days-after-moonshots-kimi-k3-open-weight-launch/"
+      },
+      {
+        "date": "2026-07-19",
+        "kind": "Preview",
+        "layer": "models",
+        "note": "Alibaba previewed its 2.4T model before the open-weight release.",
+        "open": true,
+        "project": "qwen3-8",
+        "title": "Qwen3.8-Max preview",
+        "url": "https://www.marktechpost.com/2026/07/19/alibaba-previews-qwen3-8-max-a-2-4-trillion-parameter-multimodal-model-days-after-moonshots-kimi-k3-open-weight-launch/"
+      },
+      {
+        "date": "2026-07-15",
+        "kind": "Milestone",
+        "layer": "scheduling",
+        "note": "GPU sharing across vendors on Kubernetes moves up from Sandbox.",
+        "open": true,
+        "project": "hami",
+        "title": "HAMi reaches CNCF Incubating",
+        "url": "https://www.cncf.io/blog/2026/07/15/hami-becomes-a-cncf-incubating-project/"
+      }
+    ],
+    "label": "July 2026",
+    "summary": "The open-weight size race peaked."
+  },
+  "2026-08": {
+    "events": [
+      {
+        "date": "2026-08-14",
+        "kind": "Launch",
+        "layer": "models",
+        "note": "27B dense and 2.4T MoE models under Apache-2.0.",
+        "open": true,
+        "project": "qwen3-8",
+        "title": "Qwen3.8 open weights",
+        "url": "https://the-decoder.com/alibabas-qwen-team-releases-qwen-3-8-models-with-open-weights-under-the-apache-2-0-license/"
+      },
+      {
+        "date": "2026-08-12",
+        "kind": "Launch",
+        "layer": "gateway",
+        "note": "NVIDIA's open-source router for sending agent traffic to cheaper models.",
+        "open": true,
+        "project": "switchyard",
+        "title": "NeMo Switchyard",
+        "url": "https://www.theregister.com/ai-and-ml/2026/08/12/nvidias-latest-solution-for-soaring-enterprise-costs-nemo-switchyard-software-router/5286911"
+      },
+      {
+        "date": "2026-08-11",
+        "kind": "Launch",
+        "layer": "models",
+        "note": "30B MoE open model for fast agent workloads.",
+        "open": true,
+        "project": "nemotron-3-5-lightning",
+        "title": "Nemotron 3.5 Lightning",
+        "url": "https://blogs.nvidia.com/blog/nemotron-lightning-switchyard-rtx-dgx/"
+      }
+    ],
+    "label": "August 2026",
+    "summary": "Open-weight models got bigger at the top and faster at the edge, and NVIDIA moved into model routing."
+  },
+  "2026-09": {
     "events": [
       {
         "date": "2026-09-25",
@@ -353,186 +401,506 @@
     "label": "September 2026",
     "summary": "Frontier labs shipped new flagships while open releases spread to robotics and multimodal MoE, and KV cache moved further onto NVMe and dedicated flash storage."
   },
-  {
-    "id": "2026-08",
+  "2026-10": {
     "events": [
       {
-        "date": "2026-08-14",
-        "kind": "Launch",
+        "date": "2026-10",
+        "kind": "Trending",
         "layer": "models",
-        "note": "27B dense and 2.4T MoE models under Apache-2.0.",
+        "note": "SGLang, Ollama and Workers AI added support for classifier-style decision models.",
         "open": true,
-        "project": "qwen3-8",
-        "title": "Qwen3.8 open weights",
-        "url": "https://the-decoder.com/alibabas-qwen-team-releases-qwen-3-8-models-with-open-weights-under-the-apache-2-0-license/"
+        "project": "",
+        "title": "Decision models reach serving stacks",
+        "url": "https://github.com/sgl-project/sglang/releases"
       },
       {
-        "date": "2026-08-12",
-        "kind": "Launch",
-        "layer": "gateway",
-        "note": "NVIDIA's open-source router for sending agent traffic to cheaper models.",
+        "date": "2026-10",
+        "kind": "Release",
+        "layer": "engines",
+        "note": "Wider NVFP4 KV cache support, a structured decisions endpoint, and Python 3.10 dropped.",
         "open": true,
-        "project": "switchyard",
-        "title": "NeMo Switchyard",
-        "url": "https://www.theregister.com/ai-and-ml/2026/08/12/nvidias-latest-solution-for-soaring-enterprise-costs-nemo-switchyard-software-router/5286911"
+        "project": "vllm",
+        "title": "vLLM v0.32.0",
+        "url": "https://newreleases.io/project/github/vllm-project/vllm/release/v0.32.0"
       },
       {
-        "date": "2026-08-11",
-        "kind": "Launch",
+        "date": "2026-10-29",
+        "kind": "Release",
         "layer": "models",
-        "note": "30B MoE open model for fast agent workloads.",
+        "note": "1T total, about 49B active weights under a modified MIT license with a model-as-a-service clause.",
         "open": true,
-        "project": "nemotron-3-5-lightning",
-        "title": "Nemotron 3.5 Lightning",
-        "url": "https://blogs.nvidia.com/blog/nemotron-lightning-switchyard-rtx-dgx/"
-      }
-    ],
-    "label": "August 2026",
-    "summary": "Open-weight models got bigger at the top and faster at the edge, and NVIDIA moved into model routing."
-  },
-  {
-    "id": "2026-07",
-    "events": [
-      {
-        "date": "2026-07",
-        "kind": "Launch",
-        "layer": "models",
-        "note": "2.8T MoE, the largest open-weight model to date.",
-        "open": true,
-        "project": "kimi-k3",
-        "title": "Kimi K3",
-        "url": "https://www.marktechpost.com/2026/07/19/alibaba-previews-qwen3-8-max-a-2-4-trillion-parameter-multimodal-model-days-after-moonshots-kimi-k3-open-weight-launch/"
+        "project": "mistral-large-4",
+        "title": "Mistral Large 4 weights",
+        "url": "https://mistral.ai/news/mistral-large-4-oss/"
       },
       {
-        "date": "2026-07-19",
+        "date": "2026-10-28",
         "kind": "Preview",
         "layer": "models",
-        "note": "Alibaba previewed its 2.4T model before the open-weight release.",
-        "open": true,
-        "project": "qwen3-8",
-        "title": "Qwen3.8-Max preview",
-        "url": "https://www.marktechpost.com/2026/07/19/alibaba-previews-qwen3-8-max-a-2-4-trillion-parameter-multimodal-model-days-after-moonshots-kimi-k3-open-weight-launch/"
+        "note": "Released first to cyber defenders before wider availability on Nov 10.",
+        "open": false,
+        "project": "gemini-4-carbon",
+        "title": "Gemini 4 Carbon limited release",
+        "url": "https://www.itechpost.com/articles/237686/20261030/google-reveals-gemini-4-carbon-its-latest-frontier-ai-model-restricted-access.htm"
       },
       {
-        "date": "2026-07-15",
-        "kind": "Milestone",
-        "layer": "scheduling",
-        "note": "GPU sharing across vendors on Kubernetes moves up from Sandbox.",
-        "open": true,
-        "project": "hami",
-        "title": "HAMi reaches CNCF Incubating",
-        "url": "https://www.cncf.io/blog/2026/07/15/hami-becomes-a-cncf-incubating-project/"
-      }
-    ],
-    "label": "July 2026",
-    "summary": "The open-weight size race peaked."
-  },
-  {
-    "id": "2026-06",
-    "events": [
-      {
-        "date": "2026-06",
+        "date": "2026-10-27",
         "kind": "Launch",
         "layer": "models",
-        "note": "744B MoE from Z.ai focused on long-horizon coding.",
+        "note": "Seven text, audio and omni models under the LFM Open License 1.0.",
         "open": true,
-        "project": "glm-5-2",
-        "title": "GLM-5.2",
-        "url": "https://www.thundercompute.com/blog/best-open-source-llms"
-      }
-    ],
-    "label": "June 2026",
-    "summary": ""
-  },
-  {
-    "id": "2026-04",
-    "events": [
+        "project": "lfm3",
+        "title": "Liquid AI LFM3",
+        "url": "https://www.liquid.ai/blog/lfm3"
+      },
       {
-        "date": "2026-04",
+        "date": "2026-10-26",
         "kind": "Launch",
         "layer": "models",
-        "note": "1M-token context MoE models under MIT.",
-        "open": true,
-        "project": "deepseek-v4",
-        "title": "DeepSeek V4 Pro and Flash",
-        "url": "https://www.thundercompute.com/blog/best-open-source-llms"
+        "note": "Low-cost GPT-6.1 tier at $1 input and $5 output per million tokens.",
+        "open": false,
+        "project": "gpt-6-1-terra",
+        "title": "GPT-6.1 Terra",
+        "url": "https://openai.com/index/introducing-gpt-6-1-terra/"
       },
       {
-        "date": "2026-04-25",
-        "kind": "Milestone",
-        "layer": "storage",
-        "note": "The open-source repo became read-only, pushing self-hosters toward AIStore, Garage and Ceph.",
-        "open": true,
-        "project": "minio",
-        "title": "MinIO community edition archived",
-        "url": "https://stormdevelopments.ca/blog/minio-s-community-edition-is-archived-what-still-runs-in-2026/"
-      }
-    ],
-    "label": "April 2026",
-    "summary": ""
-  },
-  {
-    "id": "2026-03",
-    "events": [
-      {
-        "date": "2026-03-24",
-        "kind": "Milestone",
-        "layer": "orchestration",
-        "note": "Accepted as a CNCF Sandbox project.",
-        "open": true,
-        "project": "llm-d",
-        "title": "llm-d joins CNCF",
-        "url": "https://www.cncf.io/blog/2026/03/24/welcome-llm-d-to-the-cncf-evolving-kubernetes-into-sota-ai-infrastructure/"
+        "date": "2026-10-23",
+        "kind": "Launch",
+        "layer": "models",
+        "note": "2.8T total, 104B active MoE launched on the API, with weights promised for early November.",
+        "open": false,
+        "project": "kimi-k3-1-pro",
+        "title": "Kimi K3.1 Pro API",
+        "url": "https://www.kimi.ai/blog/kimi-k3-1-pro"
       },
       {
-        "date": "2026-03-20",
-        "kind": "Milestone",
-        "layer": "agents",
-        "note": "Kubernetes publishes guidance for running agents in isolated sandboxes.",
-        "open": true,
-        "project": "agent-sandbox",
-        "title": "Agent Sandbox on the Kubernetes blog",
-        "url": "https://kubernetes.io/blog/2026/03/20/running-agents-on-kubernetes-with-agent-sandbox"
-      },
-      {
-        "date": "2026-03-16",
+        "date": "2026-10-22",
         "kind": "Release",
         "layer": "orchestration",
-        "note": "Production release with KVBM, NIXL and Grove, adopted by AWS, Azure, Google Cloud and OCI.",
+        "note": "Adds router flow control hooks, snapshot-backed engine failover and runtime GPU budget changes.",
         "open": true,
         "project": "dynamo",
-        "title": "NVIDIA Dynamo 1.0",
-        "url": "https://nvidianews.nvidia.com/news/dynamo-1-0"
+        "title": "Dynamo v1.6.0",
+        "url": "https://docs.nvidia.com/dynamo/latest/reference/releases/v1-6-0"
       },
       {
-        "date": "2026-03",
+        "date": "2026-10-21",
         "kind": "Launch",
         "layer": "models",
-        "note": "119B MoE with 6.5B active parameters, Apache-2.0.",
+        "note": "39.8B total, about 2.5B active MoE under Apache-2.0.",
         "open": true,
-        "project": "mistral-small-4",
-        "title": "Mistral Small 4",
-        "url": "https://www.thundercompute.com/blog/best-open-source-llms"
+        "project": "recursive-flint",
+        "title": "Recursive Flint",
+        "url": "https://recursive.com/updates/introducing-recursive-flint"
+      },
+      {
+        "date": "2026-10-20",
+        "kind": "Release",
+        "layer": "orchestration",
+        "note": "Adds multi-tenant flow control, router HA and a stable v1 config API.",
+        "open": true,
+        "project": "llm-d",
+        "title": "llm-d 1.0",
+        "url": "https://newsroom.ibm.com/2026-10-20-llm-d-1-0-advances-open,-cost-efficient-ai-inference-for-production-scale"
+      },
+      {
+        "date": "2026-10-19",
+        "kind": "Launch",
+        "layer": "models",
+        "note": "Diffusion language model from Inception, API only.",
+        "open": false,
+        "project": "mercury-3",
+        "title": "Inception Mercury 3",
+        "url": "https://www.inceptionlabs.ai/blog/introducing-mercury-3"
+      },
+      {
+        "date": "2026-10-19",
+        "kind": "Launch",
+        "layer": "models",
+        "note": "1M context. Weights followed on Oct 23 under the MiniMax Community License.",
+        "open": true,
+        "project": "minimax-m3-1-flash",
+        "title": "MiniMax M3.1 Flash",
+        "url": "https://www.minimax.io/blog/minimax-m31f"
+      },
+      {
+        "date": "2026-10-17",
+        "kind": "Release",
+        "layer": "models",
+        "note": "Refreshed DeepSeek-V4.1-Flash checkpoint under MIT.",
+        "open": true,
+        "project": "deepseek-v4-1-flash",
+        "title": "DeepSeek-V4.1-Flash-1017",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
+      },
+      {
+        "date": "2026-10-16",
+        "kind": "Release",
+        "layer": "models",
+        "note": "501B total, 23B active weights posted under Apache-2.0 with a speculative decoding drafter.",
+        "open": true,
+        "project": "reflection-beam",
+        "title": "Reflection Beam weights",
+        "url": "https://reflection.ai/blog/beam-is-available"
+      },
+      {
+        "date": "2026-10-15",
+        "kind": "Launch",
+        "layer": "models",
+        "note": "816B total, 42B active MoE with 1M context under the Muse Model License.",
+        "open": true,
+        "project": "muse-spark-open",
+        "title": "Meta Muse Spark Open",
+        "url": "https://thenewstack.io/meta-muse-spark-open/"
+      },
+      {
+        "date": "2026-10-13",
+        "kind": "Release",
+        "layer": "models",
+        "note": "Gemini 4 Argon reached general availability in the Gemini API.",
+        "open": false,
+        "project": "gemini-4-argon",
+        "title": "Gemini 4 Argon GA",
+        "url": "https://www.digitalapplied.com/blog/ai-model-releases-october-2026-tracker"
+      },
+      {
+        "date": "2026-10-07",
+        "kind": "Launch",
+        "layer": "models",
+        "note": "Small model at $0.10 input and $0.50 output per million tokens, about 75% below Haiku 4.5.",
+        "open": false,
+        "project": "claude-haiku-5-5",
+        "title": "Claude Haiku 5.5",
+        "url": "https://www.anthropic.com/claude-haiku-5-5"
+      },
+      {
+        "date": "2026-10-07",
+        "kind": "Milestone",
+        "layer": "engines",
+        "note": "About 5x agentic throughput since day 0 from caching, CUDA graph and kernel work.",
+        "open": true,
+        "project": "vllm",
+        "title": "vLLM speeds up DeepSeek-V4.1-Flash",
+        "url": "https://vllm.ai/blog/2026-10-07-deepseek-v41-flash"
+      },
+      {
+        "date": "2026-10-06",
+        "kind": "Preview",
+        "layer": "models",
+        "note": "1T total, 49B active multimodal MoE. Preview API now, weights due end of October.",
+        "open": true,
+        "project": "mistral-large-4",
+        "title": "Mistral Large 4 preview",
+        "url": "https://mistral.ai/news/mistral-large-4/"
+      },
+      {
+        "date": "2026-10-06",
+        "kind": "Launch",
+        "layer": "agents",
+        "note": "Sierra and Meta proposed an OAuth-based standard for personal agents. Spec v0.1 due this month.",
+        "open": true,
+        "project": "personal-agent-protocol",
+        "title": "Personal Agent Protocol",
+        "url": "https://sierra.ai/blog/introducing-personal-agent-protocol"
+      },
+      {
+        "date": "2026-10-06",
+        "kind": "Release",
+        "layer": "storage",
+        "note": "Adds a semantic layer, knowledge graph and GPU data processing engine, shipping from December.",
+        "open": false,
+        "project": "dell-ai-data-platform",
+        "title": "Dell AI Data Platform update",
+        "url": "https://www.blocksandfiles.com/ai-ml/2026/10/06/dell-upgrades-ai-data-platform-to-serve-better-data-faster-to-gpu-ai-compute/5301384"
+      },
+      {
+        "date": "2026-10-05",
+        "kind": "Preview",
+        "layer": "models",
+        "note": "501B total, 23B active MoE. Apache-2.0 weights promised later in October.",
+        "open": true,
+        "project": "reflection-beam",
+        "title": "Reflection Beam",
+        "url": "https://reflection.ai/blog/introducing-beam"
+      },
+      {
+        "date": "2026-10-05",
+        "kind": "Release",
+        "layer": "engines",
+        "note": "Adds vllm preload for fast restarts and draft-model speculative decoding on Model Runner V2.",
+        "open": true,
+        "project": "vllm",
+        "title": "vLLM v0.31.0",
+        "url": "https://github.com/vllm-project/vllm/releases"
+      },
+      {
+        "date": "2026-10-02",
+        "kind": "Release",
+        "layer": "engines",
+        "note": "Adds a Decisions API, Rust prefix cache core and new model support.",
+        "open": true,
+        "project": "sglang",
+        "title": "SGLang v0.5.21",
+        "url": "https://github.com/sgl-project/sglang/releases"
+      },
+      {
+        "date": "2026-10-02",
+        "kind": "Launch",
+        "layer": "managed",
+        "note": "Serverless and reserved endpoints for open frontier models on Prime Intellect GPUs.",
+        "open": false,
+        "project": "prime-inference",
+        "title": "Prime Inference",
+        "url": "https://www.primeintellect.ai/blog/prime-inference"
+      },
+      {
+        "date": "2026-10-01",
+        "kind": "Launch",
+        "layer": "models",
+        "note": "Apache-2.0 decision models on Workers AI and Hugging Face.",
+        "open": true,
+        "project": "cloudflare-clef",
+        "title": "Cloudflare Clef and Clef-flash",
+        "url": "https://blog.cloudflare.com/clef-decision-models/"
+      },
+      {
+        "date": "2026-10-01",
+        "kind": "Launch",
+        "layer": "models",
+        "note": "Apache-2.0 decision model that scores options in one forward pass, about 115 ms on an RTX 3090.",
+        "open": true,
+        "project": "strands-decider-2b",
+        "title": "AWS Strands Decider 2B",
+        "url": "https://strandsagents.com/blog/introducing-strands-decider/"
       }
     ],
-    "label": "March 2026",
-    "summary": "Disaggregated serving went mainstream: Dynamo reached 1.0 and llm-d joined the CNCF."
+    "label": "October 2026",
+    "summary": "Decision models opened the month, then Meta, Reflection, Mistral and Moonshot shipped very large open-weight MoE models while Google and OpenAI added new Gemini 4 and GPT-6.1 tiers."
   },
-  {
-    "id": "2026-01",
+  "2026-11": {
     "events": [
       {
-        "date": "2026-01-06",
+        "date": "2026-11",
+        "kind": "Release",
+        "layer": "engines",
+        "note": "KV cache sized from measured memory by default. Model Runner V1 removed.",
+        "open": true,
+        "project": "vllm",
+        "title": "vLLM v0.34.0",
+        "url": "https://alphasignal.ai/news/vllm-0-34-reclaims-gpu-memory-and-boosts-cache-capacity-by-9-5"
+      },
+      {
+        "date": "2026-11",
+        "kind": "Release",
+        "layer": "engines",
+        "note": "Adds megakernel decode plugins, Paged Experts and TPU7x support.",
+        "open": true,
+        "project": "sglang",
+        "title": "SGLang v0.5.23",
+        "url": "https://newreleases.io/project/github/sgl-project/sglang/release/v0.5.23"
+      },
+      {
+        "date": "2026-11",
+        "kind": "Release",
+        "layer": "models",
+        "note": "2.8T total, 104B active MoE weights on Hugging Face under a modified MIT license.",
+        "open": true,
+        "project": "kimi-k3-1-pro",
+        "title": "Kimi K3.1 Pro weights",
+        "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+      },
+      {
+        "date": "2026-11-20",
+        "kind": "Launch",
+        "layer": "models",
+        "note": "Looped MoE with 3.4B active parameters and about 20GB NVFP4 weights for local use.",
+        "open": true,
+        "project": "inkling-2-mini",
+        "title": "Thinking Machines Inkling 2 Mini",
+        "url": "https://www.testingcatalog.com/thinking-machines-releases-inkling-2-mini-looped-open-model/"
+      },
+      {
+        "date": "2026-11-20",
+        "kind": "Launch",
+        "layer": "models",
+        "note": "Open 3B and 8B continuous diffusion language models with few-step and self-speculative variants.",
+        "open": true,
+        "project": "nemotron-labs-sigma",
+        "title": "NVIDIA Nemotron-Labs-Sigma",
+        "url": "https://research.nvidia.com/labs/genair/sigma/"
+      },
+      {
+        "date": "2026-11-18",
+        "kind": "Launch",
+        "layer": "models",
+        "note": "Mid-tier Gemini 4 model at $3 input and $15 output per million tokens.",
+        "open": false,
+        "project": "gemini-4-neon",
+        "title": "Gemini 4 Neon",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+      },
+      {
+        "date": "2026-11-17",
+        "kind": "Launch",
+        "layer": "models",
+        "note": "Astra API price drops 20% versus GPT-6 Astra. Sol keeps its price.",
+        "open": false,
+        "project": "gpt-6-2",
+        "title": "GPT-6.2 Astra and Sol",
+        "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol"
+      },
+      {
+        "date": "2026-11-17",
+        "kind": "Release",
+        "layer": "models",
+        "note": "Foundry also widened its model router to the top 50 Foundry models.",
+        "open": false,
+        "project": "microsoft-decision-1-1",
+        "title": "Microsoft Decision 1.1 GA at Ignite",
+        "url": "https://www.notebookcheck.net/Microsoft-expands-Foundry-model-router-at-Ignite-2026-as-costs-climb.1453248.0.html"
+      },
+      {
+        "date": "2026-11-16",
+        "kind": "Launch",
+        "layer": "models",
+        "note": "2.4T total, 71B active MoE with 1M context. API-only.",
+        "open": false,
+        "project": "qwen4-max",
+        "title": "Qwen4-Max",
+        "url": "https://www.alibabacloud.com/press-room/alibaba-unveils-qwen4-max"
+      },
+      {
+        "date": "2026-11-16",
+        "kind": "Launch",
+        "layer": "models",
+        "note": "224B total, 12B active MoE. API on Nov 16, weights on Hugging Face on Nov 19.",
+        "open": true,
+        "project": "hy4-flash",
+        "title": "Tencent Hy4 Flash",
+        "url": "https://www.startupresearcher.com/news/tencent-releases-hy4-flash-weights-for-local-deployment"
+      },
+      {
+        "date": "2026-11-12",
+        "kind": "Release",
+        "layer": "models",
+        "note": "594B total, 17B active MoE. Weights posted under Apache-2.0 a week after the hosted launch.",
+        "open": true,
+        "project": "inkling-2-small",
+        "title": "Inkling 2 Small weights",
+        "url": "https://thinkingmachines.ai/news/inkling-2-small/"
+      },
+      {
+        "date": "2026-11-10",
+        "kind": "Milestone",
+        "layer": "agents",
+        "note": "NVIDIA donated the agent sandbox runtime at KubeCon NA.",
+        "open": true,
+        "project": "nvidia-openshell",
+        "title": "OpenShell joins CNCF Sandbox",
+        "url": "https://www.cncf.io/blog/2026/11/10/welcoming-openshell-to-the-cncf-open-governance-to-secure-agentic-ai/"
+      },
+      {
+        "date": "2026-11-10",
+        "kind": "Milestone",
+        "layer": "agents",
+        "note": "Google donated both at Sandbox level.",
+        "open": true,
+        "project": "agent-substrate",
+        "title": "Agent Substrate and gVisor go to CNCF",
+        "url": "https://opensource.googleblog.com/2026/11/sandboxing-untrusted-ai-agents-at-scale.html"
+      },
+      {
+        "date": "2026-11-10",
+        "kind": "Milestone",
+        "layer": "mlops",
+        "note": "The Ray operator for Kubernetes moved to the CNCF.",
+        "open": true,
+        "project": "kuberay",
+        "title": "KubeRay joins CNCF Sandbox",
+        "url": "https://www.cncf.io/blog/2026/11/10/donating-kuberay-to-cncf/"
+      },
+      {
+        "date": "2026-11-10",
+        "kind": "Milestone",
+        "layer": "scheduling",
+        "note": "Part of the KubeCon NA batch of CNCF maturity changes.",
+        "open": true,
+        "project": "ocm",
+        "title": "Open Cluster Management moves to Incubating",
+        "url": "https://www.cncf.io/blog/2026/11/10/open-cluster-management-ocm-becomes-a-cncf-incubating-project/"
+      },
+      {
+        "date": "2026-11-10",
+        "kind": "Release",
+        "layer": "models",
+        "note": "Introductory price of $2 input and $10 output per million tokens until Nov 30.",
+        "open": false,
+        "project": "gemini-4-carbon",
+        "title": "Gemini 4 Carbon opens to paid API users",
+        "url": "https://letsdatascience.com/news/google-rolls-out-gemini-4-carbon-to-general-public-9b41bcb4"
+      },
+      {
+        "date": "2026-11-10",
+        "kind": "Release",
+        "layer": "agents",
+        "note": "Runs on Agent Substrate and adds conversation checkpoints, approvals and credential injection.",
+        "open": true,
+        "project": "kagent",
+        "title": "kagent 1.0 GA",
+        "url": "https://www.solo.io/blog/announcing-kagent-1-0-ga"
+      },
+      {
+        "date": "2026-11-10",
+        "kind": "Milestone",
+        "layer": "finetune",
+        "note": "Google's Kubernetes-native RL post-training service entered the CNCF Sandbox.",
+        "open": true,
+        "project": "openrl",
+        "title": "OpenRL joins CNCF Sandbox",
+        "url": "https://www.cncf.io/announcements/2026/11/10/cncf-hits-major-milestones-with-global-community-growth-record-industry-investment-and-a-new-generation-of-projects-to-build-ai-systems-in-production/"
+      },
+      {
+        "date": "2026-11-10",
+        "kind": "Launch",
+        "layer": "storage",
+        "note": "Restores checkpointed inference replicas in seconds. NVKE and NVKR managed Kubernetes kits went to public preview the same day.",
+        "open": true,
+        "project": "nvidia-snapshot",
+        "title": "NVIDIA Snapshot, NVKE and NVKR",
+        "url": "https://blogs.nvidia.com/blog/open-source-openshell-infrastructure/"
+      },
+      {
+        "date": "2026-11-09",
+        "kind": "Launch",
+        "layer": "models",
+        "note": "Up to 30% faster output than 5.1. Mythos 5.2 is limited to vetted organizations.",
+        "open": false,
+        "project": "claude-fable-5-2",
+        "title": "Claude Fable 5.2 and Mythos 5.2",
+        "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      },
+      {
+        "date": "2026-11-05",
         "kind": "Launch",
         "layer": "kv",
-        "note": "BlueField-4 based flash tier for KV cache, with storage vendors signing on.",
+        "note": "Shared-storage KV tier with IBM Storage Scale and Dynamo.",
         "open": false,
-        "project": "nvidia-cmx",
-        "title": "NVIDIA inference context memory storage",
-        "url": "https://blocksandfiles.com/2026/01/06/nvidia-standardizes-gpu-cluster-kv-cache-offload-to-nvme-ssds/"
+        "project": "supermicro-kv-cache",
+        "title": "Supermicro, IBM and NVIDIA KV cache platform",
+        "url": "https://futurumgroup.com/insights/supermicro-ibm-and-nvidia-cut-inference-latency-56x-with-kv-cache-on-shared-storage/"
+      },
+      {
+        "date": "2026-11-01",
+        "kind": "Release",
+        "layer": "engines",
+        "note": "CUDA 13 builds only, a /v1/decisions endpoint, and Medusa speculators removed.",
+        "open": true,
+        "project": "vllm",
+        "title": "vLLM v0.33.0",
+        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0"
       }
     ],
-    "label": "January 2026",
-    "summary": "KV cache moved out to flash: NVIDIA defined a storage tier just for inference context."
+    "label": "November 2026",
+    "summary": "Labs shipped mid-cycle frontier updates, large open-weight MoEs from Moonshot and Thinking Machines landed on Hugging Face, and KubeCon moved agent sandboxes and RL tooling into the CNCF."
   }
-]
+}
